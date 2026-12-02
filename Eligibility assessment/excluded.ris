@@ -1,0 +1,296 @@
+TY  - CONF
+TI  - Secure and privacy-preserving federated learning-based resource allocation for next generation networks
+AU  - Dandoush, Abdulhalim
+AU  - Gouissem, Ala
+AU  - Ciftler, Bekir Sait
+T2  - International Conference on Innovation and Technological Advances for Sustainability
+A2  - Al-Naemi, Salem
+A2  - Benlamri, Rachid
+A2  - Sadiq, Rehan
+A2  - Farooque, Aitazaz
+A2  - Phillips, Michael
+C3  - Innovation and Technological Advances for Sustainability
+DA  - 2024///
+PY  - 2024
+DO  - 10.1201/9781003496724
+SP  - 440
+EP  - 448
+PB  - CRC Press
+L1  - https://openresearchlibrary.org/ext/api/media/d74feb20-1ee5-4dd3-9645-51186125792c/assets/external_content.pdf
+ER  - 
+
+TY  - CONF
+TI  - Disentangling the tension between automation and augmentation with artificial intelligence in healthcare
+AU  - Grüning, Maximilian
+AU  - Trenz, Manuel
+AU  - Pinto dos Santos, Daniel
+T2  - Americas Conference on Information Systems
+C1  - Panama
+C3  - AMCIS 2023 Proceedings
+DA  - 2023///
+PY  - 2023
+IS  - 8
+SP  - 1349
+UR  - https://aisel.aisnet.org/amcis2023/sig_health/sig_health/8
+ER  - 
+
+TY  - JOUR
+TI  - Combining Machine Learning Defenses without Conflicts
+AU  - Duddu, Vasisht
+AU  - Zhang, Rui
+AU  - Asokan, N.
+T2  - Transactions on Machine Learning Research
+DA  - 2025///
+PY  - 2025
+SN  - 2835-8856
+UR  - https://openreview.net/forum?id=C7FgsjfFRC
+ER  - 
+
+TY  - JOUR
+TI  - Artificial intelligence in smart home security: balancing innovation with ethics
+AU  - Sharah, Ashraf Al
+AU  - Alawneh, Tareq A.
+AU  - Owida, Hamza Abu
+AU  - Alkasassbeh, Jawdat S.
+AU  - Iqbal, Zahid
+T2  - Bulletin of Electrical Engineering and Informatics
+AB  - Because of the evolution of artificial intelligence (AI), home security has progressed from a basic security system to an active architecture that is responsive and adaptive to real world situations. Due to the rapid adoption of AI in smart systems, there is increasing suspicion surrounding privacy issues and ethical ambiguity, as well as gaps when it comes to regulating these technologies. We provide an overview of AI in smart home security applications and examine the area of security, access control, intrusion detection, human action recognition, and research on intelligent automation. We summarize the last decade of evolution, with some summaries of previous on computer vision, authentication systems, and finding unusual patterns recently. Our key findings include the development of approaches to improve real time security monitoring, dramatic reductions in false alarms, and customization of home access using AI. Improvements in security have also increased risk with respect to ethical ambiguity as well as technical issues in certain cases. In this paper, we offers pathways for improved AI system design, proposed formal data protection regulations, and examples of simplifying complex system for user comprehension, which also establishes the groundwork for future efforts. Home security should balance new opportunities with ethical considerations.
+DA  - 2025/12/01/
+PY  - 2025
+DO  - 10.11591/eei.v14i6.9674
+DP  - DOI.org (Crossref)
+VL  - 14
+IS  - 6
+SP  - 4601
+EP  - 4613
+J2  - Bulletin EEI
+SN  - 2302-9285, 2089-3191
+ST  - Artificial intelligence in smart home security
+UR  - https://beei.org/index.php/EEI/article/view/9674
+Y2  - 2026/11/27/13:29:36
+L1  - https://beei.org/index.php/EEI/article/download/9674/4481
+ER  - 
+
+TY  - CONF
+TI  - On the Conflict Between Robustness and Learning in Collaborative Machine Learning
+AU  - Raynal, Mathilde
+AU  - Troncoso, Carmela
+T2  - 2025 IEEE Symposium on Security and Privacy (SP)
+C1  - San Francisco, CA, USA
+C3  - 2025 IEEE Symposium on Security and Privacy (SP)
+DA  - 2025/05/12/
+PY  - 2025
+DO  - 10.1109/SP61157.2025.00249
+DP  - DOI.org (Crossref)
+SP  - 2171
+EP  - 2189
+PB  - IEEE
+SN  - 979-8-3315-2236-0
+UR  - https://ieeexplore.ieee.org/document/11023472/
+Y2  - 2026/11/27/15:17:08
+L1  - https://arxiv.org/pdf/2402.13700
+ER  - 
+
+TY  - CONF
+TI  - Navigating the Trade-Off Between Explainability and Privacy
+AU  - Schmidt, Johanna
+AU  - Pietsch, Verena
+AU  - Nocker, Martin
+AU  - Rader, Michael
+AU  - Montuoro, Alessio
+T2  - 15th International Conference on Information Visualization Theory and Applications
+C1  - Rome, Italy
+C3  - Proceedings of the 19th International Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications
+DA  - 2024///
+PY  - 2024
+DO  - 10.5220/0012472200003660
+DP  - DOI.org (Crossref)
+SP  - 726
+EP  - 733
+PB  - SCITEPRESS - Science and Technology Publications
+SN  - 978-989-758-679-8
+UR  - https://www.scitepress.org/DigitalLibrary/Link.aspx?doi=10.5220/0012472200003660
+Y2  - 2026/11/27/15:20:58
+ER  - 
+
+TY  - JOUR
+TI  - Analysis and Benchmarking of feature reduction for classification under computational constraints
+AU  - Subasi, Omer
+AU  - Ghosh, Sayan
+AU  - Manzano, Joseph
+AU  - Palmer, Bruce
+AU  - Marquez, Andrés
+T2  - Machine Learning: Science and Technology
+AB  - Abstract
+            
+              Machine learning is most often expensive in terms of computational and memory costs due to training with large volumes of data. Current computational limitations of many computing systems motivate us to investigate practical approaches, such as feature selection and reduction, to reduce the time and memory costs while not sacrificing the accuracy of classification algorithms. In this work, we carefully review, analyze, and identify the feature reduction methods that have low costs/overheads in terms of time and memory. Then, we evaluate the identified reduction methods in terms of their impact on the accuracy, precision, time, and memory costs of traditional classification algorithms.
+              Specifically, we focus on the least resource intensive feature reduction methods that are available in Scikit-Learn library. Since our goal is to identify the best performing low-cost reduction methods, we do not consider complex expensive reduction algorithms in this study.
+              In our evaluation, we find that at quadratic-scale feature reduction, the classification algorithms achieve the best trade-off among competitive performance metrics. Results show that the overall training times are reduced 61%, the model sizes are reduced 6×, and accuracy scores increase 25% compared to the baselines on average with quadratic scale reduction.
+DA  - 2024/06/01/
+PY  - 2024
+DO  - 10.1088/2632-2153/ad3726
+DP  - DOI.org (Crossref)
+VL  - 5
+IS  - 2
+SP  - 020501
+J2  - Mach. Learn.: Sci. Technol.
+SN  - 2632-2153
+UR  - https://iopscience.iop.org/article/10.1088/2632-2153/ad3726
+Y2  - 2026/11/27/15:24:22
+L1  - https://iopscience.iop.org/article/10.1088/2632-2153/ad3726/pdf
+ER  - 
+
+TY  - JOUR
+TI  - A review for navigating the trade-offs: evaluating open-source and proprietary large language models for clinical and biomedical information extraction
+AU  - Sugihara, Yutaka
+AU  - Milosavljevic, Aleksandar
+AU  - Jankovskaja, Skaidre
+AU  - Falk, Magnus
+T2  - Frontiers in Digital Health
+AB  - The exponential growth of biomedical data necessitates advanced tools for efficient information extraction (IE) to support clinical decision-making and research. Large language models (LLMs) have emerged as transformative solutions, yet their application in healthcare raises critical trade-offs between open-source (OSS) and proprietary models. This review evaluates IE workflows such as named entity recognition, relation extraction, and terminology normalization, through five axes: performance (including schema fidelity), reproducibility, cost, transparency &amp; auditability, and patient-centric governance. While proprietary models excel in schema compliance and complex reasoning, OSS models offer advantages in auditability, local control, and cost-effectiveness. Challenges such as schema fidelity, reproducibility, and ethical considerations like algorithmic fairness and data sovereignty are emphasized. The analysis highlights that OSS models, though requiring domain-specific adaptation, enable greater transparency and customization for privacy-sensitive tasks, whereas proprietary systems face limitations in bias mitigation and regulatory alignment. By addressing technical, ethical, and operational challenges, this work underscores the importance of context-aware model selection to balance innovation with accountability in clinical AI deployment. The findings advocate for hybrid approaches that integrate OSS flexibility with proprietary capabilities, ensuring equitable, reliable, and compliant healthcare solutions.
+DA  - 2026/04/01/
+PY  - 2026
+DO  - 10.3389/fdgth.2026.1778786
+DP  - DOI.org (Crossref)
+VL  - 8
+SP  - 1778786
+J2  - Front. Digit. Health
+SN  - 2673-253X
+ST  - A review for navigating the trade-offs
+UR  - https://www.frontiersin.org/articles/10.3389/fdgth.2026.1778786/full
+Y2  - 2026/11/27/15:24:45
+L1  - https://public-pages-files-2025.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1778786/pdf
+ER  - 
+
+TY  - JOUR
+TI  - Using Machine Learning to Calibrate Automated Performance Assessment in a Virtual Laboratory: Exploring the Trade-Off between Accuracy and Explainability
+AU  - Zafeiropoulos, Vasilis
+AU  - Kalles, Dimitris
+T2  - Applied Sciences
+AB  - Hellenic Open University has been developing Onlabs, a virtual biology laboratory simulating its on-site laboratory, for its students to be trained before the on-site learning activities. The evaluation of user performance in Onlabs is based on a scoring algorithm, which admits some optimization by means of Genetic Algorithms and Artificial Neural Networks. Moreover, for a particular experimental procedure (microscoping), we have experimented with incorporating into it some background knowledge about the procedure, which allows one to break it down in a series of conceptually linked steps in a hierarchical fashion. In this work, we review the flat and hierarchical modes used for the calibration of the automated assessment mechanism and offer an experimental comparison of both approaches with the aim of devising automated scoring schemes which are fit for training in an at-a-distance learning context. Overall, the genetic algorithm fails to deliver good convergence results in the non-hierarchical setting but performs better in the hierarchical one. On the other hand, the neural network most of the time converges, with the non-hierarchical network achieving a slightly better convergence than the hierarchical one, with the latter, however, delivering a smoother and more realistic assessment mechanism.
+DA  - 2024/09/06/
+PY  - 2024
+DO  - 10.3390/app14177944
+DP  - DOI.org (Crossref)
+VL  - 14
+IS  - 17
+SP  - 7944
+J2  - Applied Sciences
+LA  - en
+SN  - 2076-3417
+ST  - Using Machine Learning to Calibrate Automated Performance Assessment in a Virtual Laboratory
+UR  - https://www.mdpi.com/2076-3417/14/17/7944
+Y2  - 2026/11/27/15:39:05
+L1  - https://www.mdpi.com/2076-3417/14/17/7944/pdf?version=1725586932
+ER  - 
+
+TY  - JOUR
+TI  - Attacking all tasks at once using adversarial examples in multi-task learning
+AU  - Zhang, Lijun
+AU  - Liu, Xiao
+AU  - Mahmood, Kaleel
+AU  - Ding, Caiwen
+AU  - Guan, Hui
+T2  - Neurocomputing
+DA  - 2025/12//
+PY  - 2025
+DO  - 10.1016/j.neucom.2025.131503
+DP  - DOI.org (Crossref)
+VL  - 656
+SP  - 131503
+J2  - Neurocomputing
+LA  - en
+SN  - 09252312
+UR  - https://linkinghub.elsevier.com/retrieve/pii/S0925231225021757
+Y2  - 2026/11/27/15:39:35
+L1  - https://arxiv.org/pdf/2305.12066
+ER  - 
+
+TY  - JOUR
+TI  - Balancing Security and Efficiency in GAI-Driven Semantic Communication: Challenges, Solutions, and Future Paths
+AU  - Zhang, Qianyun
+AU  - Shi, Jiting
+AU  - Zeng, Weihao
+AU  - Xu, Xinyu
+AU  - Guan, Zhenyu
+AU  - Li, Shufeng
+AU  - Qin, Zhijin
+T2  - IEEE Network
+DA  - 2025/09//
+PY  - 2025
+DO  - 10.1109/MNET.2025.3578783
+DP  - DOI.org (Crossref)
+VL  - 39
+IS  - 5
+SP  - 88
+EP  - 96
+J2  - IEEE Network
+SN  - 0890-8044, 1558-156X
+ST  - Balancing Security and Efficiency in GAI-Driven Semantic Communication
+UR  - https://ieeexplore.ieee.org/document/11030612/
+Y2  - 2026/11/27/15:41:42
+ER  - 
+
+TY  - JOUR
+TI  - On Assessing Trustworthy AI in Healthcare. Machine Learning as a Supportive Tool to Recognize Cardiac Arrest in Emergency Calls
+AU  - Zicari, Roberto V.
+AU  - Brusseau, James
+AU  - Blomberg, Stig Nikolaj
+AU  - Christensen, Helle Collatz
+AU  - Coffee, Megan
+AU  - Ganapini, Marianna B.
+AU  - Gerke, Sara
+AU  - Gilbert, Thomas Krendl
+AU  - Hickman, Eleanore
+AU  - Hildt, Elisabeth
+AU  - Holm, Sune
+AU  - Kühne, Ulrich
+AU  - Madai, Vince I.
+AU  - Osika, Walter
+AU  - Spezzatti, Andy
+AU  - Schnebel, Eberhard
+AU  - Tithi, Jesmin Jahan
+AU  - Vetter, Dennis
+AU  - Westerlund, Magnus
+AU  - Wurth, Renee
+AU  - Amann, Julia
+AU  - Antun, Vegard
+AU  - Beretta, Valentina
+AU  - Bruneault, Frédérick
+AU  - Campano, Erik
+AU  - Düdder, Boris
+AU  - Gallucci, Alessio
+AU  - Goffi, Emmanuel
+AU  - Haase, Christoffer Bjerre
+AU  - Hagendorff, Thilo
+AU  - Kringen, Pedro
+AU  - Möslein, Florian
+AU  - Ottenheimer, Davi
+AU  - Ozols, Matiss
+AU  - Palazzani, Laura
+AU  - Petrin, Martin
+AU  - Tafur, Karin
+AU  - Tørresen, Jim
+AU  - Volland, Holger
+AU  - Kararigas, Georgios
+T2  - Frontiers in Human Dynamics
+AB  - Artificial Intelligence (AI) has the potential to greatly improve the delivery of healthcare and other services that advance population health and wellbeing. However, the use of AI in healthcare also brings potential risks that may cause unintended harm. To guide future developments in AI, the High-Level Expert Group on AI set up by the European Commission (EC), recently published ethics guidelines for what it terms “trustworthy” AI. These guidelines are aimed at a variety of stakeholders, especially guiding practitioners toward more ethical and more robust applications of AI. In line with efforts of the EC, AI ethics scholarship focuses increasingly on converting abstract principles into actionable recommendations. However, the interpretation, relevance, and implementation of trustworthy AI depend on the domain and the context in which the AI system is used. The main contribution of this paper is to demonstrate how to use the general AI HLEG trustworthy AI guidelines in practice in the healthcare domain. To this end, we present a best practice of assessing the use of machine learning as a supportive tool to recognize cardiac arrest in emergency calls. The AI system under assessment is currently in use in the city of Copenhagen in Denmark. The assessment is accomplished by an independent team composed of philosophers, policy makers, social scientists, technical, legal, and medical experts. By leveraging an interdisciplinary team, we aim to expose the complex trade-offs and the necessity for such thorough human review when tackling socio-technical applications of AI in healthcare. For the assessment, we use a process to assess trustworthy AI, called
+              
+                1
+              
+              Z-Inspection
+              ®
+              to identify specific challenges and potential ethical trade-offs when we consider AI in practice.
+DA  - 2021/07/08/
+PY  - 2021
+DO  - 10.3389/fhumd.2021.673104
+DP  - DOI.org (Crossref)
+VL  - 3
+SP  - 673104
+J2  - Front. Hum. Dyn.
+SN  - 2673-2726
+UR  - https://www.frontiersin.org/articles/10.3389/fhumd.2021.673104/full
+Y2  - 2026/11/27/15:44:04
+L1  - https://www.frontiersin.org/articles/10.3389/fhumd.2021.673104/pdf
+ER  - 
+

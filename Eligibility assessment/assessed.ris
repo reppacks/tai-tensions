@@ -1,0 +1,890 @@
+TY  - CONF
+TI  - Secure and privacy-preserving federated learning-based resource allocation for next generation networks
+AU  - Dandoush, Abdulhalim
+AU  - Gouissem, Ala
+AU  - Ciftler, Bekir Sait
+T2  - International Conference on Innovation and Technological Advances for Sustainability
+A2  - Al-Naemi, Salem
+A2  - Benlamri, Rachid
+A2  - Sadiq, Rehan
+A2  - Farooque, Aitazaz
+A2  - Phillips, Michael
+C3  - Innovation and Technological Advances for Sustainability
+DA  - 2024///
+PY  - 2024
+DO  - 10.1201/9781003496724
+SP  - 440
+EP  - 448
+PB  - CRC Press
+L1  - https://openresearchlibrary.org/ext/api/media/d74feb20-1ee5-4dd3-9645-51186125792c/assets/external_content.pdf
+ER  - 
+
+TY  - CONF
+TI  - Disentangling the tension between automation and augmentation with artificial intelligence in healthcare
+AU  - Grüning, Maximilian
+AU  - Trenz, Manuel
+AU  - Pinto dos Santos, Daniel
+T2  - Americas Conference on Information Systems
+C1  - Panama
+C3  - AMCIS 2023 Proceedings
+DA  - 2023///
+PY  - 2023
+IS  - 8
+SP  - 1349
+UR  - https://aisel.aisnet.org/amcis2023/sig_health/sig_health/8
+ER  - 
+
+TY  - JOUR
+TI  - Combining Machine Learning Defenses without Conflicts
+AU  - Duddu, Vasisht
+AU  - Zhang, Rui
+AU  - Asokan, N.
+T2  - Transactions on Machine Learning Research
+DA  - 2025///
+PY  - 2025
+SN  - 2835-8856
+UR  - https://openreview.net/forum?id=C7FgsjfFRC
+ER  - 
+
+TY  - JOUR
+TI  - Privacy Risks and Preservation Methods in Explainable Artificial Intelligence: A Scoping Review
+AU  - Allana, Sonal
+AU  - Kankanhalli, Mohan
+AU  - Dara, Rozita
+T2  - Transactions on Machine Learning Research
+DA  - 2025///
+PY  - 2025
+SN  - 2835-8856
+UR  - https://openreview.net/forum?id=q9nykJfzku
+ER  - 
+
+TY  - JOUR
+TI  - Artificial intelligence in smart home security: balancing innovation with ethics
+AU  - Sharah, Ashraf Al
+AU  - Alawneh, Tareq A.
+AU  - Owida, Hamza Abu
+AU  - Alkasassbeh, Jawdat S.
+AU  - Iqbal, Zahid
+T2  - Bulletin of Electrical Engineering and Informatics
+AB  - Because of the evolution of artificial intelligence (AI), home security has progressed from a basic security system to an active architecture that is responsive and adaptive to real world situations. Due to the rapid adoption of AI in smart systems, there is increasing suspicion surrounding privacy issues and ethical ambiguity, as well as gaps when it comes to regulating these technologies. We provide an overview of AI in smart home security applications and examine the area of security, access control, intrusion detection, human action recognition, and research on intelligent automation. We summarize the last decade of evolution, with some summaries of previous on computer vision, authentication systems, and finding unusual patterns recently. Our key findings include the development of approaches to improve real time security monitoring, dramatic reductions in false alarms, and customization of home access using AI. Improvements in security have also increased risk with respect to ethical ambiguity as well as technical issues in certain cases. In this paper, we offers pathways for improved AI system design, proposed formal data protection regulations, and examples of simplifying complex system for user comprehension, which also establishes the groundwork for future efforts. Home security should balance new opportunities with ethical considerations.
+DA  - 2025/12/01/
+PY  - 2025
+DO  - 10.11591/eei.v14i6.9674
+DP  - DOI.org (Crossref)
+VL  - 14
+IS  - 6
+SP  - 4601
+EP  - 4613
+J2  - Bulletin EEI
+SN  - 2302-9285, 2089-3191
+ST  - Artificial intelligence in smart home security
+UR  - https://beei.org/index.php/EEI/article/view/9674
+Y2  - 2026/11/27/13:29:36
+L1  - https://beei.org/index.php/EEI/article/download/9674/4481
+ER  - 
+
+TY  - CONF
+TI  - The unfair side of Privacy Enhancing Technologies: addressing the trade-offs between PETs and fairness
+AU  - Calvi, Alessandra
+AU  - Malgieri, Gianclaudio
+AU  - Kotzinos, Dimitris
+T2  - FAccT '24: The 2024 ACM Conference on Fairness, Accountability, and Transparency
+C1  - Rio de Janeiro Brazil
+C3  - The 2024 ACM Conference on Fairness, Accountability, and Transparency
+DA  - 2024/06/03/
+PY  - 2024
+DO  - 10.1145/3630106.3659024
+DP  - DOI.org (Crossref)
+SP  - 2047
+EP  - 2059
+LA  - en
+PB  - ACM
+SN  - 979-8-4007-0450-5
+ST  - The unfair side of Privacy Enhancing Technologies
+ER  - 
+
+TY  - JOUR
+TI  - Recent Advances of Differential Privacy in Centralized Deep Learning: A Systematic Survey
+AU  - Demelius, Lea
+AU  - Kern, Roman
+AU  - Trügler, Andreas
+T2  - ACM Computing Surveys
+AB  - Differential privacy has become a widely popular method for data protection in machine learning, especially since it allows formulating strict mathematical privacy guarantees. This survey provides an overview of the state of the art of differentially private centralized deep learning, thorough analyses of recent advances and open problems, as well as a discussion of potential future developments in the field. Based on a systematic literature review, the following topics are addressed: emerging application domains, differentially private generative models, auditing and evaluation methods for private models, protection against a broad range of threats and attacks, and improvements of privacy-utility tradeoffs.
+DA  - 2025/06/30/
+PY  - 2025
+DO  - 10.1145/3712000
+DP  - DOI.org (Crossref)
+VL  - 57
+IS  - 6
+SP  - 1
+EP  - 28
+J2  - ACM Comput. Surv.
+LA  - en
+SN  - 0360-0300, 1557-7341
+ST  - Recent Advances of Differential Privacy in Centralized Deep Learning
+UR  - https://dl.acm.org/doi/10.1145/3712000
+Y2  - 2026/11/27/13:46:29
+L1  - https://arxiv.org/pdf/2309.16398
+ER  - 
+
+TY  - CONF
+TI  - SoK: Unintended Interactions among Machine Learning Defenses and Risks
+AU  - Duddu, Vasisht
+AU  - Szyller, Sebastian
+AU  - Asokan, N.
+T2  - 2024 IEEE Symposium on Security and Privacy (SP)
+C1  - San Francisco, CA, USA
+C3  - 2024 IEEE Symposium on Security and Privacy (SP)
+DA  - 2024/05/19/
+PY  - 2024
+DO  - 10.1109/SP54263.2024.00243
+DP  - DOI.org (Crossref)
+SP  - 2996
+EP  - 3014
+PB  - IEEE
+SN  - 979-8-3503-3130-1
+ST  - SoK
+UR  - https://ieeexplore.ieee.org/document/10646709/
+Y2  - 2026/11/27/13:47:39
+L1  - https://arxiv.org/pdf/2312.04542
+ER  - 
+
+TY  - GEN
+TI  - Privacy, Utility, Effort, Transparency and Fairness: Identifying and Swaying Trade-offs in Privacy Preserving Machine Learning through Hybrid Methods
+AU  - Eleks, Marian
+AU  - Ihler Jakob
+AU  - Rebstadt, Jonas
+AU  - Kortum-Landwehr, Henrik
+AU  - Thomas, Oliver
+AB  - As Artificial Intelligence (AI) permeates most economic sectors, the discipline Privacy Preserving Machine Learning (PPML) gains increasing importance as a way to ensure appropriate handling of sensitive data in the machine learning process. Although PPML-methods stand to provide privacy protection in AI use cases, each one comes with a trade-off. Practitioners applying PPML-methods increasingly request an overview of the types and impacts of these trade-offs. To aid this gap in knowledge, this article applies design science research to collect trade-off dimensions and method impacts in an extensive literature review. It then evaluates the specific trade-offs with a focus group of experts and finally constructs an overview over PPML-methods and method combinations’ impact. The final trade-off dimensions are privacy, utility, effort, transparency, and fairness. Seven PPML-methods and their combinations are evaluated according to their impact in these dimensions, resulting in a vast collection of design knowledge and identified research gaps.
+DA  - 2024///
+PY  - 2024
+DO  - 10.18420/INF2024_02
+DP  - DOI.org (Datacite)
+LA  - en
+PB  - Gesellschaft für Informatik e.V.
+ST  - Privacy, Utility, Effort, Transparency and Fairness
+UR  - https://dltest.gi.de/handle/20.500.12116/45177
+Y2  - 2026/11/27/13:55:50
+KW  - Design Science
+KW  - Hybrid Methods
+KW  - Privacy Preserving Machine Learning
+KW  - Trade-off
+ER  - 
+
+TY  - JOUR
+TI  - Advanced Privacy-Utility Optimization Techniques in Federated Learning with Differential Privacy for IoMT – A Review
+AU  - Farooqi, Shaista Ashraf
+AU  - Rahman, Aedah Abd
+AU  - Saad, Amna
+T2  - International Journal of Interactive Mobile Technologies (iJIM)
+AB  - This paper reviews advanced optimization techniques to address the privacy-utility tradeoff in federated learning with differential privacy (FL-DP), focusing on applications in the Internet of Medical Things (IoMT). IoMT systems face significant challenges, including heterogeneous, non-IID data distributions, resource-constrained devices, and stringent privacy regulations such as HIPAA and GDPR, making it complex to ensure robust privacy while maintaining high model utility. The review explores methods such as adaptive privacy budgeting, which dynamically adjusts privacy parameters (∈) based on data sensitivity and device capabilities, and client selection strategies that enhance global model accuracy by prioritizing high-quality data contributions while effectively managing privacy budgets. Techniques like gradient clipping and noise scaling are examined for their ability to mitigate the negative impact of differential privacy (DP) noise, ensuring stability in real-time applications like remote patient monitoring and anomaly detection. This study analyzes existing techniques and identifies gaps in advancing scalable and efficient FL-DP frameworks in IoMT. Future directions include AI-driven adaptive privacy mechanisms and energy-efficient optimization algorithms to enhance the scalability, performance, and sustainability of FL-DP in IoMT environments. These advancements aim to develop secure, high-performance IoMT systems that comply with privacy standards while addressing real-world healthcare challenges.
+DA  - 2025/10/07/
+PY  - 2025
+DO  - 10.3991/ijim.v19i19.57619
+DP  - DOI.org (Crossref)
+VL  - 19
+IS  - 19
+SP  - 134
+EP  - 150
+J2  - Int. J. Interact. Mob. Technol.
+SN  - 1865-7923
+UR  - https://online-journals.org/index.php/i-jim/article/view/57619
+Y2  - 2026/11/27/13:58:25
+L1  - https://online-journals.org/index.php/i-jim/article/download/57619/16633
+ER  - 
+
+TY  - JOUR
+TI  - Taming the Triangle: On the Interplays Between Fairness, Interpretability, and Privacy in Machine Learning
+AU  - Ferry, Julien
+AU  - Aïvodji, Ulrich
+AU  - Gambs, Sébastien
+AU  - Huguet, Marie‐José
+AU  - Siala, Mohamed
+T2  - Computational Intelligence
+AB  - ABSTRACT
+            Machine learning techniques are increasingly used for high‐stakes decision‐making, such as college admissions, loan attribution, or recidivism prediction. Thus, it is crucial to ensure that the models learnt can be audited or understood by human users, do not create or reproduce discrimination or bias and do not leak sensitive information regarding their training data. Indeed, interpretability, fairness, and privacy are key requirements for the development of responsible machine learning, and all three have been studied extensively during the last decade. However, they were mainly considered in isolation, while in practice they interplay with each other, either positively or negatively. In this survey paper, we review the literature on the interactions between these three desiderata. More precisely, for each pairwise interaction, we summarize the identified synergies and tensions. These findings highlight several fundamental theoretical and empirical conflicts, while also demonstrating that jointly considering these different requirements is challenging when one aims at preserving a high level of utility. To solve this issue, we also discuss possible conciliation mechanisms, showing that a careful design can enable to successfully handle these different concerns in practice.
+DA  - 2025/08//
+PY  - 2025
+DO  - 10.1111/coin.70113
+DP  - DOI.org (Crossref)
+VL  - 41
+IS  - 4
+SP  - e70113
+J2  - Computational Intelligence
+LA  - en
+SN  - 0824-7935, 1467-8640
+ST  - Taming the Triangle
+UR  - https://onlinelibrary.wiley.com/doi/10.1111/coin.70113
+Y2  - 2026/11/27/13:59:28
+L1  - https://arxiv.org/pdf/2312.16191
+ER  - 
+
+TY  - JOUR
+TI  - An Adversarial Perspective on Accuracy, Robustness, Fairness, and Privacy: Multilateral-Tradeoffs in Trustworthy ML
+AU  - Gittens, Alex
+AU  - Yener, Bulent
+AU  - Yung, Moti
+T2  - IEEE Access
+DA  - 2022///
+PY  - 2022
+DO  - 10.1109/ACCESS.2022.3218715
+DP  - DOI.org (Crossref)
+VL  - 10
+SP  - 120850
+EP  - 120865
+J2  - IEEE Access
+SN  - 2169-3536
+ST  - An Adversarial Perspective on Accuracy, Robustness, Fairness, and Privacy
+UR  - https://ieeexplore.ieee.org/document/9933776/
+Y2  - 2026/11/27/14:02:17
+L1  - https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=9933776&ref=
+ER  - 
+
+TY  - JOUR
+TI  - Triangular Trade-off between Robustness, Accuracy, and Fairness in Deep Neural Networks: A Survey
+AU  - Li, Jingyang
+AU  - Li, Guoqiang
+T2  - ACM Computing Surveys
+AB  - With the rapid development of deep learning, AI systems are being used more in complex and important domains and necessitates the simultaneous fulfillment of multiple constraints: accurate, robust, and fair. Accuracy measures how well a DNN can generalize to new data. Robustness demonstrates how well the network can withstand minor perturbations without changing the results. Fairness focuses on treating different groups equally. This survey provides an overview of the triangular trade-off among robustness, accuracy, and fairness in neural networks. This trade-off makes it difficult for AI systems to achieve true intelligence and is connected to generalization, robustness, and fairness in deep learning. The survey explores these trade-offs and their relationships to adversarial examples, adversarial training, and fair machine learning. The trade-offs between accuracy and robustness, accuracy and fairness, and robustness and fairness have been studied to different extents. However, there is a lack of taxonomy and analysis of these trade-offs. The accuracy-robustness trade-off is inherent in Gaussian models, but it varies when classes are not closely distributed. The accuracy-fairness and robustness-fairness trade-offs have been assessed empirically, but their theoretical nature needs more investigation. This survey aims to explore the origins, evolution, influencing factors, and future research directions of these trade-offs.
+DA  - 2025/06/30/
+PY  - 2025
+DO  - 10.1145/3645088
+DP  - DOI.org (Crossref)
+VL  - 57
+IS  - 6
+SP  - 1
+EP  - 40
+J2  - ACM Comput. Surv.
+LA  - en
+SN  - 0360-0300, 1557-7341
+ST  - Triangular Trade-off between Robustness, Accuracy, and Fairness in Deep Neural Networks
+UR  - https://dl.acm.org/doi/10.1145/3645088
+Y2  - 2026/11/27/15:04:44
+ER  - 
+
+TY  - JOUR
+TI  - Trustworthy AI: A Computational Perspective
+AU  - Liu, Haochen
+AU  - Wang, Yiqi
+AU  - Fan, Wenqi
+AU  - Liu, Xiaorui
+AU  - Li, Yaxin
+AU  - Jain, Shaili
+AU  - Liu, Yunhao
+AU  - Jain, Anil
+AU  - Tang, Jiliang
+T2  - ACM Transactions on Intelligent Systems and Technology
+AB  - In the past few decades,
+              artificial intelligence (AI)
+              technology has experienced swift developments, changing everyone’s daily life and profoundly altering the course of human society. The intention behind developing AI was and is to benefit humans by reducing labor, increasing everyday conveniences, and promoting social good. However, recent research and AI applications indicate that AI can cause unintentional harm to humans by, for example, making unreliable decisions in safety-critical scenarios or undermining fairness by inadvertently discriminating against a group or groups. Consequently, trustworthy AI has recently garnered increased attention regarding the need to avoid the adverse effects that AI could bring to people, so people can fully trust and live in harmony with AI technologies.
+            
+            A tremendous amount of research on trustworthy AI has been conducted and witnessed in recent years. In this survey, we present a comprehensive appraisal of trustworthy AI from a computational perspective to help readers understand the latest technologies for achieving trustworthy AI. Trustworthy AI is a large and complex subject, involving various dimensions. In this work, we focus on six of the most crucial dimensions in achieving trustworthy AI: (i) Safety & Robustness, (ii) Nondiscrimination & Fairness, (iii) Explainability, (iv) Privacy, (v) Accountability & Auditability, and (vi) Environmental Well-being. For each dimension, we review the recent related technologies according to a taxonomy and summarize their applications in real-world systems. We also discuss the accordant and conflicting interactions among different dimensions and discuss potential aspects for trustworthy AI to investigate in the future.
+DA  - 2023/02/28/
+PY  - 2023
+DO  - 10.1145/3546872
+DP  - DOI.org (Crossref)
+VL  - 14
+IS  - 1
+SP  - 1
+EP  - 59
+J2  - ACM Trans. Intell. Syst. Technol.
+LA  - en
+SN  - 2157-6904, 2157-6912
+ST  - Trustworthy AI
+UR  - https://dl.acm.org/doi/10.1145/3546872
+Y2  - 2026/11/27/15:05:55
+ER  - 
+
+TY  - JOUR
+TI  - AI adoption and diffusion in public administration: A systematic literature review and future research agenda
+AU  - Madan, Rohit
+AU  - Ashok, Mona
+T2  - Government Information Quarterly
+DA  - 2023/01//
+PY  - 2023
+DO  - 10.1016/j.giq.2022.101774
+DP  - DOI.org (Crossref)
+VL  - 40
+IS  - 1
+SP  - 101774
+J2  - Government Information Quarterly
+LA  - en
+SN  - 0740624X
+ST  - AI adoption and diffusion in public administration
+UR  - https://linkinghub.elsevier.com/retrieve/pii/S0740624X22001101
+Y2  - 2026/11/27/15:06:50
+L1  - https://centaur.reading.ac.uk/107999/8/1-s2.0-S0740624X22001101-main.pdf
+ER  - 
+
+TY  - JOUR
+TI  - A Multifaceted Survey on Federated Learning: Fundamentals, Paradigm Shifts, Practical Issues, Recent Developments, Partnerships, Trade-Offs, Trustworthiness, and Ways Forward
+AU  - Majeed, Abdul
+AU  - Hwang, Seong Oun
+T2  - IEEE Access
+DA  - 2024///
+PY  - 2024
+DO  - 10.1109/ACCESS.2024.3413069
+DP  - DOI.org (Crossref)
+VL  - 12
+SP  - 84643
+EP  - 84679
+J2  - IEEE Access
+SN  - 2169-3536
+ST  - A Multifaceted Survey on Federated Learning
+UR  - https://ieeexplore.ieee.org/document/10555253/
+Y2  - 2026/11/27/15:07:16
+L1  - https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=10555253&ref=
+ER  - 
+
+TY  - CONF
+TI  - A Taxonomy for Sentiment Analysis on Social Networks: AI Approaches and Synthesis
+AU  - Mekhzoumi, Dalila
+AU  - Boulkaboul, Sahar
+AU  - Amroun, Kamal
+T2  - 2025 International Conference on Emerging Technologies and Computing (IC_ETC)
+C1  - Brest, France
+C3  - 2025 International Conference on Emerging Technologies and Computing (IC_ETC)
+DA  - 2025/06/23/
+PY  - 2025
+DO  - 10.1109/IC_ETC65981.2025.11141152
+DP  - DOI.org (Crossref)
+SP  - 1
+EP  - 6
+PB  - IEEE
+SN  - 979-8-3315-8747-5
+ST  - A Taxonomy for Sentiment Analysis on Social Networks
+UR  - https://ieeexplore.ieee.org/document/11141152/
+Y2  - 2026/11/27/15:08:01
+ER  - 
+
+TY  - JOUR
+TI  - Balancing privacy and performance in federated learning: A systematic literature review on methods and metrics
+AU  - Mohammadi, Samaneh
+AU  - Balador, Ali
+AU  - Sinaei, Sima
+AU  - Flammini, Francesco
+T2  - Journal of Parallel and Distributed Computing
+DA  - 2024/10//
+PY  - 2024
+DO  - 10.1016/j.jpdc.2024.104918
+DP  - DOI.org (Crossref)
+VL  - 192
+SP  - 104918
+J2  - Journal of Parallel and Distributed Computing
+LA  - en
+SN  - 07437315
+ST  - Balancing privacy and performance in federated learning
+UR  - https://linkinghub.elsevier.com/retrieve/pii/S0743731524000820
+Y2  - 2026/11/27/15:08:31
+L1  - https://ri.diva-portal.org/smash/get/diva2:1872879/FULLTEXT01
+ER  - 
+
+TY  - CONF
+TI  - Federated Learning at the Forefront of Fairness: A Multifaceted Perspective
+AU  - Mukhtiar, Noorain
+AU  - Mahmood, Adnan
+AU  - Zhou, Yipeng
+AU  - Yang, Jian
+AU  - Teng, Jing
+AU  - Sheng, Quan Z.
+T2  - Thirty-Fourth International Joint Conference on Artificial Intelligence {IJCAI-25}
+AB  - Fairness in Federated Learning (FL) is emerging as a critical factor driven by heterogeneous clients’ constraints and balanced model performance across various scenarios. In this survey, we delineate a comprehensive classification of the state-of-the-art fairness-aware approaches from a multifaceted perspective, i.e., model performance-oriented and capability-oriented. Moreover, we provide a framework to categorize and address various fairness concerns and associated technical aspects, examining their effectiveness in balancing equity and performance within FL frameworks. We further examine several significant evaluation metrics leveraged to measure fairness quantitatively. Finally, we explore exciting open research directions and propose prospective solutions that could drive future advancements in this important area, laying a solid foundation for researchers working toward fairness in FL.
+C1  - Montreal, Canada
+C3  - Proceedings of the Thirty-Fourth International Joint Conference on Artificial Intelligence
+DA  - 2025/09//
+PY  - 2025
+DO  - 10.24963/ijcai.2025/1177
+DP  - DOI.org (Crossref)
+SP  - 10603
+EP  - 10611
+LA  - en
+PB  - International Joint Conferences on Artificial Intelligence Organization
+SN  - 978-1-956792-06-5
+ST  - Federated Learning at the Forefront of Fairness
+UR  - https://www.ijcai.org/proceedings/2025/1177
+Y2  - 2026/11/27/15:10:04
+L1  - https://www.ijcai.org/proceedings/2025/1177.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Evaluating Trustworthiness in AI: Risks, Metrics, and Applications Across Industries
+AU  - Nastoska, Aleksandra
+AU  - Jancheska, Bojana
+AU  - Rizinski, Maryan
+AU  - Trajanov, Dimitar
+T2  - Electronics
+AB  - Ensuring the trustworthiness of artificial intelligence (AI) systems is critical as they become increasingly integrated into domains like healthcare, finance, and public administration. This paper explores frameworks and metrics for evaluating AI trustworthiness, focusing on key principles such as fairness, transparency, privacy, and security. This study is guided by two central questions: how can trust in AI systems be systematically measured across the AI lifecycle, and what are the trade-offs involved when optimizing for different trustworthiness dimensions? By examining frameworks such as the NIST AI Risk Management Framework (AI RMF), the AI Trust Framework and Maturity Model (AI-TMM), and ISO/IEC standards, this study bridges theoretical insights with practical applications. We identify major risks across the AI lifecycle stages and outline various metrics to address challenges in system reliability, bias mitigation, and model explainability. This study includes a comparative analysis of existing standards and their application across industries to illustrate their effectiveness. Real-world case studies, including applications in healthcare, financial services, and autonomous systems, demonstrate approaches to applying trust metrics. The findings reveal that achieving trustworthiness involves navigating trade-offs between competing metrics, such as fairness versus efficiency or privacy versus transparency, and emphasizes the importance of interdisciplinary collaboration for robust AI governance. Emerging trends suggest the need for adaptive frameworks for AI trustworthiness that evolve alongside advancements in AI technologies. This paper contributes to the field by proposing a comprehensive review of existing frameworks with guidelines for building resilient, ethical, and transparent AI systems, ensuring their alignment with regulatory requirements and societal expectations.
+DA  - 2025/07/04/
+PY  - 2025
+DO  - 10.3390/electronics14132717
+DP  - DOI.org (Crossref)
+VL  - 14
+IS  - 13
+SP  - 2717
+J2  - Electronics
+LA  - en
+SN  - 2079-9292
+ST  - Evaluating Trustworthiness in AI
+UR  - https://www.mdpi.com/2079-9292/14/13/2717
+Y2  - 2026/11/27/15:10:19
+L1  - https://www.mdpi.com/2079-9292/14/13/2717/pdf?version=1751869279
+ER  - 
+
+TY  - CONF
+TI  - Ethical AI with Balancing Bias Mitigation and Fairness in Machine Learning Models
+AU  - Nathim, Khalida Walid
+AU  - Hameed, Nada Abdulkareem
+AU  - Salih, Saja Abdulfattah
+AU  - Taher, Nada Adnan
+AU  - Salman, Hayder Mahmood
+AU  - Chornomordenko, Dmytro
+T2  - 2024 36th Conference of Open Innovations Association (FRUCT)
+C1  - Lappeenranta, Finland
+C3  - 2024 36th Conference of Open Innovations Association (FRUCT)
+DA  - 2024/10/30/
+PY  - 2024
+DO  - 10.23919/FRUCT64283.2024.10749873
+DP  - DOI.org (Crossref)
+SP  - 797
+EP  - 807
+PB  - IEEE
+SN  - 978-952-65246-2-7
+UR  - https://ieeexplore.ieee.org/document/10749873/
+Y2  - 2026/11/27/15:11:19
+ER  - 
+
+TY  - JOUR
+TI  - The accuracy versus interpretability trade-off in fraud detection model
+AU  - Nesvijevskaia, Anna
+AU  - Ouillade, Sophie
+AU  - Guilmin, Pauline
+AU  - Zucker, Jean-Daniel
+T2  - Data & Policy
+AB  - Abstract
+            Like a hydra, fraudsters adapt and circumvent increasingly sophisticated barriers erected by public or private institutions. Among these institutions, banks must quickly take measures to avoid losses while guaranteeing the satisfaction of law-abiding customers. Facing an expanding flow of operations, effective banking relies on data analytics to support established risk control processes, but also on a better understanding of the underlying fraud mechanism. In addition, fraud being a criminal offence, the evidential aspect of the process must also be considered. These legal, operational, and strategic constraints lead to compromises on the means to be implemented for fraud management. This paper first focuses on the translation of practical questions raised in the banking industry at each step of the fraud management process into performance evaluation required to design a fraud detection model. Secondly, it considers a range of machine learning approaches that address these specificities: the imbalance between fraudulent and nonfraudulent operations, the lack of fully trusted labels, the concept-drift phenomenon, and the unavoidable trade-off between accuracy and interpretability of detection. This state-of-the-art review sheds some light on a technology race between black box machine learning models improved by post-hoc interpretation and intrinsic interpretable models boosted to gain accuracy. Finally, it discusses how concrete and promising hybrid approaches can provide pragmatic, short-term answers to banks and policy makers without swallowing up stakeholders with economical and ethical stakes in this technological race.
+DA  - 2021///
+PY  - 2021
+DO  - 10.1017/dap.2021.3
+DP  - DOI.org (Crossref)
+VL  - 3
+SP  - e12
+J2  - Data & Policy
+LA  - en
+SN  - 2632-3249
+UR  - https://www.cambridge.org/core/product/identifier/S2632324921000031/type/journal_article
+Y2  - 2026/11/27/15:11:55
+ER  - 
+
+TY  - JOUR
+TI  - FairXAI - A Taxonomy and Framework for Fairness and Explainability Synergy in Machine Learning
+AU  - Ramachandranpillai, Resmi
+AU  - Baeza-Yates, Ricardo
+AU  - Heintz, Fredrik
+T2  - IEEE Transactions on Neural Networks and Learning Systems
+DA  - 2025/06//
+PY  - 2025
+DO  - 10.1109/TNNLS.2025.3528321
+DP  - DOI.org (Crossref)
+VL  - 36
+IS  - 6
+SP  - 9819
+EP  - 9836
+J2  - IEEE Trans. Neural Netw. Learning Syst.
+SN  - 2162-237X, 2162-2388
+UR  - https://ieeexplore.ieee.org/document/10848523/
+Y2  - 2026/11/27/15:16:03
+ER  - 
+
+TY  - CONF
+TI  - On the Conflict Between Robustness and Learning in Collaborative Machine Learning
+AU  - Raynal, Mathilde
+AU  - Troncoso, Carmela
+T2  - 2025 IEEE Symposium on Security and Privacy (SP)
+C1  - San Francisco, CA, USA
+C3  - 2025 IEEE Symposium on Security and Privacy (SP)
+DA  - 2025/05/12/
+PY  - 2025
+DO  - 10.1109/SP61157.2025.00249
+DP  - DOI.org (Crossref)
+SP  - 2171
+EP  - 2189
+PB  - IEEE
+SN  - 979-8-3315-2236-0
+UR  - https://ieeexplore.ieee.org/document/11023472/
+Y2  - 2026/11/27/15:17:08
+L1  - https://arxiv.org/pdf/2402.13700
+ER  - 
+
+TY  - JOUR
+TI  - Belt and Braces: When Federated Learning Meets Differential Privacy
+AU  - Ren, Xuebin
+AU  - Yang, Shusen
+AU  - Zhao, Cong
+AU  - McCann, Julie
+AU  - Xu, Zongben
+T2  - Communications of the ACM
+AB  - Federated learning (FL) has great potential for large-scale machine learning (ML) without exposing raw data. Differential privacy (DP) is the
+              de facto
+              standard of privacy protection with provable guarantees. Advances in ML suggest that DP would be a perfect fit for FL with comprehensive privacy preservation. Hence, extensive efforts have been devoted to achieving practically usable FL with DP, which however is still challenging. Practitioners often not only are not fully aware of its development and categorization, but also face a hard choice between privacy and utility. Therefore, it calls for a holistic review of current advances and an investigation into the challenges and opportunities for highly usable FL systems with a DP guarantee. In this article, we first introduce the primary concepts of FL and DP, and highlight the benefits of integration. We then review the current developments by categorizing different paradigms and notions. Aiming at usable FL with DP, we present the optimization principles to seek a better tradeoff between model utility and privacy loss. Finally, we discuss future challenges in the emergent areas and relevant research topics.
+            
+          , 
+            Building federated learning with differential privacy to train and refine machine-learning models with more comprehensive datasets can help exploit the potential of machine learning to its fullest.
+DA  - 2024/12//
+PY  - 2024
+DO  - 10.1145/3650028
+DP  - DOI.org (Crossref)
+VL  - 67
+IS  - 12
+SP  - 66
+EP  - 77
+J2  - Commun. ACM
+LA  - en
+SN  - 0001-0782, 1557-7317
+ST  - Belt and Braces
+UR  - https://dl.acm.org/doi/10.1145/3650028
+Y2  - 2026/11/27/15:17:31
+L1  - https://arxiv.org/pdf/2404.18814
+ER  - 
+
+TY  - CONF
+TI  - Navigating the Trade-Off Between Explainability and Privacy
+AU  - Schmidt, Johanna
+AU  - Pietsch, Verena
+AU  - Nocker, Martin
+AU  - Rader, Michael
+AU  - Montuoro, Alessio
+T2  - 15th International Conference on Information Visualization Theory and Applications
+C1  - Rome, Italy
+C3  - Proceedings of the 19th International Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications
+DA  - 2024///
+PY  - 2024
+DO  - 10.5220/0012472200003660
+DP  - DOI.org (Crossref)
+SP  - 726
+EP  - 733
+PB  - SCITEPRESS - Science and Technology Publications
+SN  - 978-989-758-679-8
+UR  - https://www.scitepress.org/DigitalLibrary/Link.aspx?doi=10.5220/0012472200003660
+Y2  - 2026/11/27/15:20:58
+ER  - 
+
+TY  - JOUR
+TI  - Privacy and Fairness in Machine Learning: A Survey
+AU  - Shaham, Sina
+AU  - Hajisafi, Arash
+AU  - Quan, Minh K.
+AU  - Nguyen, Dinh C.
+AU  - Krishnamachari, Bhaskar
+AU  - Peris, Charith
+AU  - Ghinita, Gabriel
+AU  - Shahabi, Cyrus
+AU  - Pathirana, Pubudu N.
+T2  - IEEE Transactions on Artificial Intelligence
+DA  - 2025/07//
+PY  - 2025
+DO  - 10.1109/TAI.2025.3531326
+DP  - DOI.org (Crossref)
+VL  - 6
+IS  - 7
+SP  - 1706
+EP  - 1726
+J2  - IEEE Trans. Artif. Intell.
+SN  - 2691-4581
+ST  - Privacy and Fairness in Machine Learning
+UR  - https://ieeexplore.ieee.org/document/10848485/
+Y2  - 2026/11/27/15:21:58
+ER  - 
+
+TY  - JOUR
+TI  - Improving energy efficiency and scalable computing in Federated Learning
+AU  - Shahid, Alvina
+AU  - Ahmad, Jamil
+AU  - Shafi, Imran
+AU  - Arshad, Muhammad Muneeb
+AU  - Khurshaid, Tahir
+AU  - Rehman, Hafiz Muhammad Raza Ur
+AU  - Ashraf, Imran
+T2  - Cluster Computing
+DA  - 2026/02//
+PY  - 2026
+DO  - 10.1007/s10586-025-05802-2
+DP  - DOI.org (Crossref)
+VL  - 29
+IS  - 1
+SP  - 14
+J2  - Cluster Comput
+LA  - en
+SN  - 1386-7857, 1573-7543
+UR  - https://link.springer.com/10.1007/s10586-025-05802-2
+Y2  - 2026/11/27/15:22:20
+ER  - 
+
+TY  - CONF
+TI  - An In-Depth Investigation of Machine Learning Powered Blockchain Approached for Privacy Preservation
+AU  - Solunke, Hiralal
+AU  - Bhaladhare, Pawan
+T2  - 2024 International Conference on Emerging Trends in Networks and Computer Communications (ETNCC)
+C1  - Windhoek, Namibia
+C3  - 2024 International Conference on Emerging Trends in Networks and Computer Communications (ETNCC)
+DA  - 2024/07/23/
+PY  - 2024
+DO  - 10.1109/ETNCC63262.2024.10767529
+DP  - DOI.org (Crossref)
+SP  - 1
+EP  - 5
+PB  - IEEE
+SN  - 979-8-3503-5326-6
+UR  - https://ieeexplore.ieee.org/document/10767529/
+Y2  - 2026/11/27/15:23:25
+ER  - 
+
+TY  - JOUR
+TI  - Trustworthy requirements for foundation models—A comprehensive survey and roadmap
+AU  - Song, Ping
+AU  - Ojo, Adegboyega
+AU  - Curry, Edward
+T2  - Engineering Applications of Artificial Intelligence
+DA  - 2026/01//
+PY  - 2026
+DO  - 10.1016/j.engappai.2025.113111
+DP  - DOI.org (Crossref)
+VL  - 163
+SP  - 113111
+J2  - Engineering Applications of Artificial Intelligence
+LA  - en
+SN  - 09521976
+UR  - https://linkinghub.elsevier.com/retrieve/pii/S0952197625031422
+Y2  - 2026/11/27/15:24:01
+ER  - 
+
+TY  - JOUR
+TI  - Analysis and Benchmarking of feature reduction for classification under computational constraints
+AU  - Subasi, Omer
+AU  - Ghosh, Sayan
+AU  - Manzano, Joseph
+AU  - Palmer, Bruce
+AU  - Marquez, Andrés
+T2  - Machine Learning: Science and Technology
+AB  - Abstract
+            
+              Machine learning is most often expensive in terms of computational and memory costs due to training with large volumes of data. Current computational limitations of many computing systems motivate us to investigate practical approaches, such as feature selection and reduction, to reduce the time and memory costs while not sacrificing the accuracy of classification algorithms. In this work, we carefully review, analyze, and identify the feature reduction methods that have low costs/overheads in terms of time and memory. Then, we evaluate the identified reduction methods in terms of their impact on the accuracy, precision, time, and memory costs of traditional classification algorithms.
+              Specifically, we focus on the least resource intensive feature reduction methods that are available in Scikit-Learn library. Since our goal is to identify the best performing low-cost reduction methods, we do not consider complex expensive reduction algorithms in this study.
+              In our evaluation, we find that at quadratic-scale feature reduction, the classification algorithms achieve the best trade-off among competitive performance metrics. Results show that the overall training times are reduced 61%, the model sizes are reduced 6×, and accuracy scores increase 25% compared to the baselines on average with quadratic scale reduction.
+DA  - 2024/06/01/
+PY  - 2024
+DO  - 10.1088/2632-2153/ad3726
+DP  - DOI.org (Crossref)
+VL  - 5
+IS  - 2
+SP  - 020501
+J2  - Mach. Learn.: Sci. Technol.
+SN  - 2632-2153
+UR  - https://iopscience.iop.org/article/10.1088/2632-2153/ad3726
+Y2  - 2026/11/27/15:24:22
+L1  - https://iopscience.iop.org/article/10.1088/2632-2153/ad3726/pdf
+ER  - 
+
+TY  - JOUR
+TI  - A review for navigating the trade-offs: evaluating open-source and proprietary large language models for clinical and biomedical information extraction
+AU  - Sugihara, Yutaka
+AU  - Milosavljevic, Aleksandar
+AU  - Jankovskaja, Skaidre
+AU  - Falk, Magnus
+T2  - Frontiers in Digital Health
+AB  - The exponential growth of biomedical data necessitates advanced tools for efficient information extraction (IE) to support clinical decision-making and research. Large language models (LLMs) have emerged as transformative solutions, yet their application in healthcare raises critical trade-offs between open-source (OSS) and proprietary models. This review evaluates IE workflows such as named entity recognition, relation extraction, and terminology normalization, through five axes: performance (including schema fidelity), reproducibility, cost, transparency &amp; auditability, and patient-centric governance. While proprietary models excel in schema compliance and complex reasoning, OSS models offer advantages in auditability, local control, and cost-effectiveness. Challenges such as schema fidelity, reproducibility, and ethical considerations like algorithmic fairness and data sovereignty are emphasized. The analysis highlights that OSS models, though requiring domain-specific adaptation, enable greater transparency and customization for privacy-sensitive tasks, whereas proprietary systems face limitations in bias mitigation and regulatory alignment. By addressing technical, ethical, and operational challenges, this work underscores the importance of context-aware model selection to balance innovation with accountability in clinical AI deployment. The findings advocate for hybrid approaches that integrate OSS flexibility with proprietary capabilities, ensuring equitable, reliable, and compliant healthcare solutions.
+DA  - 2026/04/01/
+PY  - 2026
+DO  - 10.3389/fdgth.2026.1778786
+DP  - DOI.org (Crossref)
+VL  - 8
+SP  - 1778786
+J2  - Front. Digit. Health
+SN  - 2673-253X
+ST  - A review for navigating the trade-offs
+UR  - https://www.frontiersin.org/articles/10.3389/fdgth.2026.1778786/full
+Y2  - 2026/11/27/15:24:45
+L1  - https://public-pages-files-2025.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1778786/pdf
+ER  - 
+
+TY  - JOUR
+TI  - Using Machine Learning to Calibrate Automated Performance Assessment in a Virtual Laboratory: Exploring the Trade-Off between Accuracy and Explainability
+AU  - Zafeiropoulos, Vasilis
+AU  - Kalles, Dimitris
+T2  - Applied Sciences
+AB  - Hellenic Open University has been developing Onlabs, a virtual biology laboratory simulating its on-site laboratory, for its students to be trained before the on-site learning activities. The evaluation of user performance in Onlabs is based on a scoring algorithm, which admits some optimization by means of Genetic Algorithms and Artificial Neural Networks. Moreover, for a particular experimental procedure (microscoping), we have experimented with incorporating into it some background knowledge about the procedure, which allows one to break it down in a series of conceptually linked steps in a hierarchical fashion. In this work, we review the flat and hierarchical modes used for the calibration of the automated assessment mechanism and offer an experimental comparison of both approaches with the aim of devising automated scoring schemes which are fit for training in an at-a-distance learning context. Overall, the genetic algorithm fails to deliver good convergence results in the non-hierarchical setting but performs better in the hierarchical one. On the other hand, the neural network most of the time converges, with the non-hierarchical network achieving a slightly better convergence than the hierarchical one, with the latter, however, delivering a smoother and more realistic assessment mechanism.
+DA  - 2024/09/06/
+PY  - 2024
+DO  - 10.3390/app14177944
+DP  - DOI.org (Crossref)
+VL  - 14
+IS  - 17
+SP  - 7944
+J2  - Applied Sciences
+LA  - en
+SN  - 2076-3417
+ST  - Using Machine Learning to Calibrate Automated Performance Assessment in a Virtual Laboratory
+UR  - https://www.mdpi.com/2076-3417/14/17/7944
+Y2  - 2026/11/27/15:39:05
+L1  - https://www.mdpi.com/2076-3417/14/17/7944/pdf?version=1725586932
+ER  - 
+
+TY  - JOUR
+TI  - Attacking all tasks at once using adversarial examples in multi-task learning
+AU  - Zhang, Lijun
+AU  - Liu, Xiao
+AU  - Mahmood, Kaleel
+AU  - Ding, Caiwen
+AU  - Guan, Hui
+T2  - Neurocomputing
+DA  - 2025/12//
+PY  - 2025
+DO  - 10.1016/j.neucom.2025.131503
+DP  - DOI.org (Crossref)
+VL  - 656
+SP  - 131503
+J2  - Neurocomputing
+LA  - en
+SN  - 09252312
+UR  - https://linkinghub.elsevier.com/retrieve/pii/S0925231225021757
+Y2  - 2026/11/27/15:39:35
+L1  - https://arxiv.org/pdf/2305.12066
+ER  - 
+
+TY  - JOUR
+TI  - Balancing Security and Efficiency in GAI-Driven Semantic Communication: Challenges, Solutions, and Future Paths
+AU  - Zhang, Qianyun
+AU  - Shi, Jiting
+AU  - Zeng, Weihao
+AU  - Xu, Xinyu
+AU  - Guan, Zhenyu
+AU  - Li, Shufeng
+AU  - Qin, Zhijin
+T2  - IEEE Network
+DA  - 2025/09//
+PY  - 2025
+DO  - 10.1109/MNET.2025.3578783
+DP  - DOI.org (Crossref)
+VL  - 39
+IS  - 5
+SP  - 88
+EP  - 96
+J2  - IEEE Network
+SN  - 0890-8044, 1558-156X
+ST  - Balancing Security and Efficiency in GAI-Driven Semantic Communication
+UR  - https://ieeexplore.ieee.org/document/11030612/
+Y2  - 2026/11/27/15:41:42
+ER  - 
+
+TY  - JOUR
+TI  - Distributed machine learning for next-generation communication networks: A survey on privacy, fairness, efficiency, and trade-offs
+AU  - Zhang, Wenqi
+AU  - Zhan, Dongyang
+AU  - Yu, Haining
+AU  - Zhang, Langtong
+AU  - Zhao, Bei
+AU  - Du, Xuetao
+AU  - Tian, Zhihong
+T2  - Information Fusion
+DA  - 2026/02//
+PY  - 2026
+DO  - 10.1016/j.inffus.2025.103657
+DP  - DOI.org (Crossref)
+VL  - 126
+SP  - 103657
+J2  - Information Fusion
+LA  - en
+SN  - 15662535
+ST  - Distributed machine learning for next-generation communication networks
+UR  - https://linkinghub.elsevier.com/retrieve/pii/S1566253525007298
+Y2  - 2026/11/27/15:42:02
+ER  - 
+
+TY  - JOUR
+TI  - Benchmarking Relaxed Differential Privacy in Private Learning: A Comparative Survey
+AU  - Zheng, Zhaolong
+AU  - Yao, Lin
+AU  - Hu, Haibo
+AU  - Wu, Guowei
+T2  - ACM Computing Surveys
+AB  - Differential privacy (DP), a rigorously quantifiable privacy preservation technique, has found widespread application within the domain of machine learning. As DP techniques are implemented in machine learning algorithms, a significant and intricate tradeoff between privacy and utility emerges, garnering extensive attention from researchers. In the pursuit of striking a delicate equilibrium between safeguarding sensitive data and optimizing its utility, researchers have introduced various variants of Relaxed Differential Privacy (RDP) definitions. These nuanced formulations, however, exhibit substantial diversity in their underlying principles and interpretations of the core concept of DP, thereby engendering a current void in the comprehensive synthesis of these related works.
+            The principal objective of this article is twofold. Firstly, it aims to provide a comprehensive summary of pertinent research endeavors pertaining to RDP within the realm of machine learning. Secondly, it endeavors to empirically assess the impact on both privacy and utility stemming from machine learning algorithms founded upon these RDP definitions. Additionally, this article undertakes a systematic analysis of the foundational principles underpinning distinct variants of relaxed definitions, culminating in the development of a taxonomy that categorizes these RDP definitions.
+DA  - 2025/12/31/
+PY  - 2025
+DO  - 10.1145/3729216
+DP  - DOI.org (Crossref)
+VL  - 57
+IS  - 12
+SP  - 1
+EP  - 34
+J2  - ACM Comput. Surv.
+LA  - en
+SN  - 0360-0300, 1557-7341
+ST  - Benchmarking Relaxed Differential Privacy in Private Learning
+UR  - https://dl.acm.org/doi/10.1145/3729216
+Y2  - 2026/11/27/15:43:35
+ER  - 
+
+TY  - JOUR
+TI  - On Assessing Trustworthy AI in Healthcare. Machine Learning as a Supportive Tool to Recognize Cardiac Arrest in Emergency Calls
+AU  - Zicari, Roberto V.
+AU  - Brusseau, James
+AU  - Blomberg, Stig Nikolaj
+AU  - Christensen, Helle Collatz
+AU  - Coffee, Megan
+AU  - Ganapini, Marianna B.
+AU  - Gerke, Sara
+AU  - Gilbert, Thomas Krendl
+AU  - Hickman, Eleanore
+AU  - Hildt, Elisabeth
+AU  - Holm, Sune
+AU  - Kühne, Ulrich
+AU  - Madai, Vince I.
+AU  - Osika, Walter
+AU  - Spezzatti, Andy
+AU  - Schnebel, Eberhard
+AU  - Tithi, Jesmin Jahan
+AU  - Vetter, Dennis
+AU  - Westerlund, Magnus
+AU  - Wurth, Renee
+AU  - Amann, Julia
+AU  - Antun, Vegard
+AU  - Beretta, Valentina
+AU  - Bruneault, Frédérick
+AU  - Campano, Erik
+AU  - Düdder, Boris
+AU  - Gallucci, Alessio
+AU  - Goffi, Emmanuel
+AU  - Haase, Christoffer Bjerre
+AU  - Hagendorff, Thilo
+AU  - Kringen, Pedro
+AU  - Möslein, Florian
+AU  - Ottenheimer, Davi
+AU  - Ozols, Matiss
+AU  - Palazzani, Laura
+AU  - Petrin, Martin
+AU  - Tafur, Karin
+AU  - Tørresen, Jim
+AU  - Volland, Holger
+AU  - Kararigas, Georgios
+T2  - Frontiers in Human Dynamics
+AB  - Artificial Intelligence (AI) has the potential to greatly improve the delivery of healthcare and other services that advance population health and wellbeing. However, the use of AI in healthcare also brings potential risks that may cause unintended harm. To guide future developments in AI, the High-Level Expert Group on AI set up by the European Commission (EC), recently published ethics guidelines for what it terms “trustworthy” AI. These guidelines are aimed at a variety of stakeholders, especially guiding practitioners toward more ethical and more robust applications of AI. In line with efforts of the EC, AI ethics scholarship focuses increasingly on converting abstract principles into actionable recommendations. However, the interpretation, relevance, and implementation of trustworthy AI depend on the domain and the context in which the AI system is used. The main contribution of this paper is to demonstrate how to use the general AI HLEG trustworthy AI guidelines in practice in the healthcare domain. To this end, we present a best practice of assessing the use of machine learning as a supportive tool to recognize cardiac arrest in emergency calls. The AI system under assessment is currently in use in the city of Copenhagen in Denmark. The assessment is accomplished by an independent team composed of philosophers, policy makers, social scientists, technical, legal, and medical experts. By leveraging an interdisciplinary team, we aim to expose the complex trade-offs and the necessity for such thorough human review when tackling socio-technical applications of AI in healthcare. For the assessment, we use a process to assess trustworthy AI, called
+              
+                1
+              
+              Z-Inspection
+              ®
+              to identify specific challenges and potential ethical trade-offs when we consider AI in practice.
+DA  - 2021/07/08/
+PY  - 2021
+DO  - 10.3389/fhumd.2021.673104
+DP  - DOI.org (Crossref)
+VL  - 3
+SP  - 673104
+J2  - Front. Hum. Dyn.
+SN  - 2673-2726
+UR  - https://www.frontiersin.org/articles/10.3389/fhumd.2021.673104/full
+Y2  - 2026/11/27/15:44:04
+L1  - https://www.frontiersin.org/articles/10.3389/fhumd.2021.673104/pdf
+ER  - 
+
