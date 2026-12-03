@@ -8,4 +8,18 @@ by Sara Ramezanian<sup>1,✉️</sup>, Henrik Graßhoff<sup>1,✉️</sup>, Kari
 <sup>2</sup>Lund University<br>
 ✉️ Corresponding authors: sara.ramezanian@kau.se, henrik.grasshoff@kau.se
 
-_– Latest update: 2/12/2026_
+
+## Repository structure
+
+📂 Database search<br>
+  ↪︎ 🗒️ scopus.{bib, ris} = records identified from Scopus search (n=3283)
+
+📂 Eligibility assessment<br>
+  ↪︎ 🗒️ assessed.{bib, ris} = reports assessed for eligibility (n=38)<br>
+    ↪︎ 🗒️ excluded.{bib, ris} = reports excluded after screening (n=12)<br>
+    ↪︎ 🗒️ included.{bib, ris} = reports included in the review (n=26)
+
+📂 Extraction<br>
+  ↪︎ 🗒️ snowballed.{bib, ris} = studies found through snowballing during data extraction (n=8)<br>
+  ↪︎ 🗒️ extracted.{bib, ris} = total studies included in the review (n=34)<br>
+  ↪︎ 📊 Data extraction form filled.xlsx
