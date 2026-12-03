@@ -1,0 +1,201 @@
+TY  - JOUR
+TI  - Privacy and Fairness in Federated Learning: On the Perspective of Tradeoff
+AU  - Chen, Huiqiang
+AU  - Zhu, Tianqing
+AU  - Zhang, Tao
+AU  - Zhou, Wanlei
+AU  - Yu, Philip S.
+T2  - ACM Computing Surveys
+AB  - Federated learning (FL) has been a hot topic in recent years. Ever since it was introduced, researchers have endeavored to devise FL systems that protect privacy or ensure fair results, with most research focusing on one or the other. As two crucial ethical notions, the interactions between privacy and fairness are comparatively less studied. However, since privacy and fairness compete, considering each in isolation will inevitably come at the cost of the other. To provide a broad view of these two critical topics, we presented a detailed literature review of privacy and fairness issues, highlighting unique challenges posed by FL and solutions in federated settings. We further systematically surveyed different interactions between privacy and fairness, trying to reveal how privacy and fairness could affect each other and point out new research directions in fair and private FL.
+DA  - 2024/02/29/
+PY  - 2024
+DO  - 10.1145/3606017
+DP  - DOI.org (Crossref)
+VL  - 56
+IS  - 2
+SP  - 1
+EP  - 37
+J2  - ACM Comput. Surv.
+LA  - en
+SN  - 0360-0300, 1557-7341
+ST  - Privacy and Fairness in Federated Learning
+UR  - https://dl.acm.org/doi/10.1145/3606017
+Y2  - 2026/11/27/13:42:07
+L1  - https://arxiv.org/pdf/2306.14123
+ER  - 
+
+TY  - JOUR
+TI  - Fairness and Bias in Artificial Intelligence: A Brief Survey of Sources, Impacts, and Mitigation Strategies
+AU  - Ferrara, Emilio
+T2  - Sci
+AB  - The significant advancements in applying artificial intelligence (AI) to healthcare decision-making, medical diagnosis, and other domains have simultaneously raised concerns about the fairness and bias of AI systems. This is particularly critical in areas like healthcare, employment, criminal justice, credit scoring, and increasingly, in generative AI models (GenAI) that produce synthetic media. Such systems can lead to unfair outcomes and perpetuate existing inequalities, including generative biases that affect the representation of individuals in synthetic data. This survey study offers a succinct, comprehensive overview of fairness and bias in AI, addressing their sources, impacts, and mitigation strategies. We review sources of bias, such as data, algorithm, and human decision biases—highlighting the emergent issue of generative AI bias, where models may reproduce and amplify societal stereotypes. We assess the societal impact of biased AI systems, focusing on perpetuating inequalities and reinforcing harmful stereotypes, especially as generative AI becomes more prevalent in creating content that influences public perception. We explore various proposed mitigation strategies, discuss the ethical considerations of their implementation, and emphasize the need for interdisciplinary collaboration to ensure effectiveness. Through a systematic literature review spanning multiple academic disciplines, we present definitions of AI bias and its different types, including a detailed look at generative AI bias. We discuss the negative impacts of AI bias on individuals and society and provide an overview of current approaches to mitigate AI bias, including data pre-processing, model selection, and post-processing. We emphasize the unique challenges presented by generative AI models and the importance of strategies specifically tailored to address these. Addressing bias in AI requires a holistic approach involving diverse and representative datasets, enhanced transparency and accountability in AI systems, and the exploration of alternative AI paradigms that prioritize fairness and ethical considerations. This survey contributes to the ongoing discussion on developing fair and unbiased AI systems by providing an overview of the sources, impacts, and mitigation strategies related to AI bias, with a particular focus on the emerging field of generative AI.
+DA  - 2023/12/26/
+PY  - 2023
+DO  - 10.3390/sci6010003
+DP  - DOI.org (Crossref)
+VL  - 6
+IS  - 1
+SP  - 3
+J2  - Sci
+LA  - en
+SN  - 2413-4155
+ST  - Fairness and Bias in Artificial Intelligence
+UR  - https://www.mdpi.com/2413-4155/6/1/3
+Y2  - 2026/11/27/13:59:00
+L1  - https://www.mdpi.com/2413-4155/6/1/3/pdf?version=1703577406
+ER  - 
+
+TY  - CONF
+TI  - Differential Privacy and Fairness in Decisions and Learning Tasks: A Survey
+AU  - Fioretto, Ferdinando
+AU  - Tran, Cuong
+AU  - Van Hentenryck, Pascal
+AU  - Zhu, Keyu
+T2  - Thirty-First International Joint Conference on Artificial Intelligence {IJCAI-22}
+AB  - This paper surveys the recent work in the intersection of differential privacy (DP) and fairness. It focuses on surveying the work observing that DP systems may exacerbate bias and disparate impacts for different groups of individuals. The survey reviews the conditions under which privacy and fairness may be aligned or contrasting goals, analyzes how and why DP exacerbates bias and unfairness in decision problems and learning tasks, and reviews the available solutions to mitigate the fairness issues arising in DP systems. The survey provides a unified understanding of the main challenges and potential risks arising when deploying privacy-preserving machine learning or decisions making tasks under a fairness lens.
+C1  - Vienna, Austria
+C3  - Proceedings of the Thirty-First International Joint Conference on Artificial Intelligence
+DA  - 2022/07//
+PY  - 2022
+DO  - 10.24963/ijcai.2022/766
+DP  - DOI.org (Crossref)
+SP  - 5470
+EP  - 5477
+LA  - en
+PB  - International Joint Conferences on Artificial Intelligence Organization
+SN  - 978-1-956792-00-3
+ST  - Differential Privacy and Fairness in Decisions and Learning Tasks
+UR  - https://www.ijcai.org/proceedings/2022/766
+Y2  - 2026/11/27/14:00:22
+L1  - https://www.ijcai.org/proceedings/2022/0766.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Systematic Literature Review on Differential Privacy in Machine Learning
+AU  - Jahan, Samsad
+AU  - Ge, Yongfeng
+AU  - Bertino, Elisa
+AU  - Kabir, Enamul
+AU  - Mahmud, Hasan
+AU  - Zheng, Zhonglong
+AU  - Wang, Hua
+T2  - ACM Computing Surveys
+AB  - With the rapid advancement of Machine Learning (ML) and its widespread applications in various domains, concerns over data privacy and security have become increasingly critical. Differential Privacy (DP) has emerged as a rigorous mathematical framework for privacy-preserving data analysis in ML systems, offering formal guarantees for protecting individual privacy while enabling meaningful learning. Previous surveys have lacked extensive coverage of DP and ML, failing to address the trade-offs between privacy and accuracy. Consequently, achieving a comprehensive understanding of the design, implementation, and efficiency of the DP algorithms within the ML domain is imperative. This survey provides a systematic review of DP methods across ML approaches, including traditional ML, federated learning, and deep learning. Through a thematic analysis of 106 studies, we identify key DP implementation strategies, examine their impact on model performance, and highlight the advantages and limitations of existing approaches. Our findings offer practical insights to assist researchers and practitioners in selecting appropriate DP mechanisms based on specific requirements. Finally, we discuss open challenges and future research directions to advance DP techniques for improved privacy-utility trade-offs in ML applications.
+DA  - 2026/08/30/
+PY  - 2026
+DO  - 10.1145/3800684
+DP  - DOI.org (Crossref)
+VL  - 58
+IS  - 11
+SP  - 1
+EP  - 36
+J2  - ACM Comput. Surv.
+LA  - en
+SN  - 0360-0300, 1557-7341
+UR  - https://dl.acm.org/doi/10.1145/3800684
+Y2  - 2026/11/27/14:59:34
+ER  - 
+
+TY  - CONF
+TI  - Examining the Interplay Between Privacy and Fairness for Speech Processing: A Review and Perspective
+AU  - Leschanowsky, Anna
+AU  - Das, Sneha
+T2  - 4th Symposium on Security and Privacy in Speech Communication
+C3  - 4th Symposium on Security and Privacy in Speech Communication
+DA  - 2024/09/06/
+PY  - 2024
+DO  - 10.21437/SPSC.2024-1
+DP  - DOI.org (Crossref)
+SP  - 1
+EP  - 11
+LA  - en
+PB  - ISCA
+ST  - Examining the Interplay Between Privacy and Fairness for Speech Processing
+UR  - https://www.isca-archive.org/spsc_2024/leschanowsky24_spsc.html
+Y2  - 2026/11/27/15:03:19
+L1  - https://arxiv.org/pdf/2408.15391
+ER  - 
+
+TY  - JOUR
+TI  - Navigating the privacy-explainability-utility trilemma: A survey of differential privacy and explainable AI
+AU  - Sun, Xiaowei
+AU  - Xue, Haichuan
+AU  - Sharma, Dilli Prasad
+AU  - Xue, Liang
+AU  - Lin, Xiaodong
+AU  - Xiong, Pulei
+T2  - Journal of Information and Intelligence
+DA  - 2026/07//
+PY  - 2026
+DO  - 10.1016/j.jiixd.2026.05.005
+DP  - DOI.org (Crossref)
+VL  - 4
+IS  - 4
+SP  - 328
+EP  - 349
+J2  - Journal of Information and Intelligence
+LA  - en
+SN  - 29497159
+ST  - Navigating the privacy-explainability-utility trilemma
+UR  - https://linkinghub.elsevier.com/retrieve/pii/S2949715926000454
+Y2  - 2026/11/27/15:24:55
+ER  - 
+
+TY  - CONF
+TI  - SoK: What Makes Private Learning Unfair?
+AU  - Yao, Kai
+AU  - Juarez, Marc
+T2  - 2025 IEEE Conference on Secure and Trustworthy Machine Learning (SaTML)
+C1  - Copenhagen, Denmark
+C3  - 2025 IEEE Conference on Secure and Trustworthy Machine Learning (SaTML)
+DA  - 2025/04/09/
+PY  - 2025
+DO  - 10.1109/SaTML64287.2025.00052
+DP  - DOI.org (Crossref)
+SP  - 841
+EP  - 857
+PB  - IEEE
+SN  - 979-8-3315-1711-3
+ST  - SoK
+UR  - https://ieeexplore.ieee.org/document/10992380/
+Y2  - 2026/11/27/15:38:26
+L1  - https://arxiv.org/pdf/2501.14414
+ER  - 
+
+TY  - JOUR
+TI  - A Survey of Trustworthy Federated Learning: Issues, Solutions, and Challenges
+AU  - Zhang, Yifei
+AU  - Zeng, Dun
+AU  - Luo, Jinglong
+AU  - Fu, Xinyu
+AU  - Chen, Guanzhong
+AU  - Xu, Zenglin
+AU  - King, Irwin
+T2  - ACM Transactions on Intelligent Systems and Technology
+AB  - Trustworthy artificial intelligence (TAI) has proven invaluable in curbing potential negative repercussions tied to AI applications. Within the TAI spectrum, federated learning (FL) emerges as a promising solution to safeguard personal information in distributed settings across a multitude of practical contexts. However, the realm of FL is not without its challenges. Especially worrisome are adversarial attacks targeting its algorithmic robustness and systemic confidentiality. Moreover, the presence of biases and opacity in prediction outcomes further complicates FL’s broader adoption. Consequently, there is a growing expectation for FL to instill trust. To address this, we chart out a comprehensive road-map for
+              Trustworthy Federated Learning (TFL)
+              and provide an overview of existing efforts across four pivotal dimensions:
+              Privacy and Security
+              ,
+              Robustness
+              ,
+              Fairness
+              , and
+              Explainability
+              . For each dimension, we identify potential pitfalls that might undermine TFL and present a curated selection of defensive strategies, enriched by a discourse on technical solutions tailored for TFL. Furthermore, we present potential challenges and future directions to be explored for in-depth TFL research with broader impacts.
+DA  - 2024/12/31/
+PY  - 2024
+DO  - 10.1145/3678181
+DP  - DOI.org (Crossref)
+VL  - 15
+IS  - 6
+SP  - 1
+EP  - 47
+J2  - ACM Trans. Intell. Syst. Technol.
+LA  - en
+SN  - 2157-6904, 2157-6912
+ST  - A Survey of Trustworthy Federated Learning
+UR  - https://dl.acm.org/doi/10.1145/3678181
+Y2  - 2026/11/27/15:42:36
+ER  - 
+

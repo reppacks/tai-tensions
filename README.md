@@ -20,6 +20,6 @@ by Sara Ramezanian<sup>1,✉️</sup>, Henrik Graßhoff<sup>1,✉️</sup>, Kari
     ↪︎ 🗒️ included.{bib, ris} = reports included in the review (n=26)
 
 📂 Extraction<br>
-  ↪︎ 🗒️ snowballed.{bib, ris} = studies found through snowballing during data extraction (n=8)<br>
+  ↪︎ 🗒️ snowballing.{bib, ris} = studies found through snowballing during data extraction (n=8)<br>
   ↪︎ 🗒️ extracted.{bib, ris} = total studies included in the review (n=34)<br>
   ↪︎ 📊 Data extraction form filled.xlsx
