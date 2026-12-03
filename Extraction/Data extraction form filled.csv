@@ -1,0 +1,779 @@
+Title;;;"Improving energy efficiency and scalable computing in Federated
+Learning";A Taxonomy for Sentiment Analysis on Social Networks: AI Approaches and Synthesis;"A Multifaceted Survey on Federated Learning:
+Fundamentals, Paradigm Shifts, Practical Issues,
+Recent Developments, Partnerships, Trade-Offs,
+Trustworthiness, and Ways Forward";Distributed machine learning for next-generation communication networks: A survey on privacy, fairness, efficiency, and trade-offs;Triangular trade-off between robustness, accuracy, and fairness in deep neural networks: A survey;"A Survey of Trustworthy Federated Learning: Issues,
+Solutions, and Challenges";"Trustworthy requirements for foundation models—A comprehensive survey 
+and roadmap";Advanced Privacy-Utility Optimization Techniques in Federated Learning with Differential Privacy for IoMT – A Review;Privacy and Fairness in Machine Learning: A Survey;Recent Advances of Differential Privacy in Centralized Deep Learning: A Systematic Survey;Benchmarking Relaxed Differential Privacy in Private Learning: A Comparative Survey;Privacy Risks and Preservation Methods in Explainable Artificial Intelligence: A Scoping Review;AI adoption and diffusion in public administration: A systematic literature review and future research agenda;An In-Depth Investigation of Machine Learning Powered Blockchain Approached for Privacy Preservation;The unfair side of Privacy Enhancing Technologies: addressing the trade-offs between PETs and fairness;Trustworthy AI: A Computational Perspective;Examining the Interplay Between Privacy and Fairness for Speech Processing:  A Review and Perspective;Navigating the privacy-explainability-utility trilemma: A survey of differential privacy and explainable AI;Federated Learning at the Forefront of Fairness: A Multifaceted Perspective;Ethical AI with Balancing Bias Mitigation and Fairness in Machine Learning Models;FairXAI - A Taxonomy and Framework for Fairness and Explainability Synergy in Machine Learning;Privacy, Utility, Effort, Transparency and Fairness: Identifying and Swaying Trade-offs in Privacy Preserving Machine Learning through Hybrid Methods;Sok: Unintended interactions among machine learning defenses and risks.;An adversarial perspective on accuracy, robustness, fairness, and privacy: multilateral-tradeoffs in trustworthy ML;Privacy and Fairness in Federated Learning: On the Perspective of Tradeoff;Fairness and Bias in Artificial Intelligence: A Brief Survey of Sources, Impacts, and Mitigation Strategies;"The accuracy versus interpretability trade-off in fraud
+detection model";Taming the triangle: On the interplays between fairness, interpretability, and privacy in machine learning;Belt and braces: When federated learning meets differential privacy;Balancing privacy and performance in federated learning: A systematic literature review on methods and metrics;Differential Privacy and Fairness in Decisions and Learning Tasks: A Survey;SoK: What Makes Private Learning Unfair?;Systematic Literature Review on Differential Privacy in Machine Learning;Evaluating Trustworthiness in AI: Risks, Metrics, and Applications Across Industries
+Year;;;2026;2025;2024;"2026 (issue)
+2025 (online)";2025;2024;"2026 (issue)
+2025 (online)";2025;2025;2025;2025;2025;2023;2024;2024;"2023 (issue)
+2022 (online)";2024;2026;2025;2024;2025;2024;2024;2022;2023;"2024 (issue)
+2023 (online)";2021;2025;2024;2024;2022;2025;2026;2025
+"Journal (is it only journals? Otherwise: I suggest ""Venue"")";;;Cluster Computing;"International Conference on Emerging Technologies and Computing
+ Technologies and Computing";IEEE Access;Information Fusion Journal;ACM Computing Surveys;ACM Transactions on Intelligent Systems and Technology Journal;Engineering Applications of Artificial Intelligence Journal;International Journal of Interactive Mobile Technologies (iJIM);IEEE Transactions on Artificial Intelligence;ACM Computing Surveys;ACM Computing Surveys;Transactions on Machine Learning Research;Government Information Quarterly;2024 International Conference on Emerging Trends in Networks and Computer Communications (ETNCC);The 2024 ACM Conference on Fairness, Accountability, and Transparency (FAccT ’24);ACM Transactions on Intelligent Systems and Technology;4th Symposium on Security and Privacy in Speech Communication;Journal of Information and Intelligence;Proceedings of the Thirty-Fourth International Joint Conference on Artificial Intelligence (IJCAI-25) Survey Track;36th Conference of Open Innovations Association (FRUCT);IEEE Transactions on Neural Networks and Learning Systems 36.6;INFORMATIK 2024, Lecture Notes in Informatics (LNI), Gesellschaft für Informatik;IEEE Symposium on Security and Privacy (SP);IEEE Access;ACM Computing Surveys;Sci;Data & Policy;Computational Intelligence;Communications of the ACM;Journal of Parallel and Distributed Computing;Thirty-First International Joint Conference on Artificial Intelligence (IJCAI-22);2025 IEEE Conference on Secure and Trustworthy Machine Learning (SaTML);ACM Computing Surveys;MDPI: Electronics
+Authors;;;Alvina Shahid, Jamil Ahmad, Imran Shafi, Muhammad Muneeb Arshad, Tahir Khurshaid, Hafiz Muhammad Raza ur Rehman, Imran Ashraf;"Dalila Mekhzoumi, Sahar Boulkaboul, 
+Kamal Amroun";Abdul Majeed, Seong Oun Hwang;Wenqi Zhang and Dongyang Zhan and Haining Yu and Langtong Zhang and Bei Zhao and Xuetao Du and Zhihong Tian;Li, Jingyang and Li, Guoqiang;Zhang, Yifei and Zeng, Dun and Luo, Jinglong and Fu, Xinyu and Chen, Guanzhong and Xu, Zenglin and King, Irwin;Song, Ping and Ojo, Adegboyega and Curry, Edward;Shaista Ashraf Farooqi, Aedah Abd Rahman, Amna Saad;Sina Shaham, Arash Hajisafi, Minh K. Quan, Dinh C. Nguyen, Bhaskar Krishnamachari, Charith Peris, Gabriel Ghinita, Cyrus Shahabi, and Pubudu N. Pathirana;Lea Demelius, Roman Kern, Andreas Trügler;Zhaolong Zheng, Lin Yao, Haibo Hu, Guowei Wu;Sonal Allana, Mohan Kankanhalli, Rozita Dara;Rohit Madan, Mona Ashok;Hiralal Solunke, Pawan Bhaladhare;Alessandra Calvi, Gianclaudio Malgieri, Dimitris Kotzinos;Haochen Liu, Yiqi Wang, Wenqi Fan, Xiaorui Liu, Yaxin Li, Shaili Jain, Yunhao Liu, Anil Jain, Jiliang Tang;Anna Leschanowsky, Sneha Das;Xiaowei Sun, Haichuan Xue, Dilli Prasad Sharma, Liang Xue, Xiaodong Lin, Pulei Xiong;Noorain Mukhtiar, Adnan Mahmood, Yipeng Zhou, Jian Yang, Jing Teng, Quan Z. Sheng;Khalida Walid Nathim, Nada Abdulkareem Hameed, Saja Abdulfattah Salih, Nada Adnan Taher, Hayder Mahmood Salman, Dmytro Chornomordenko;Ramachandranpillai, Resmi, Ricardo Baeza-Yates, Fredrik Heintz;"Marian Eleks , Jakob Ihler, Jonas Rebstadt , Henrik Kortum-Landwehr and Oliver Thomas
+";Duddu, Vasisht, Sebastian Szyller, and N. Asokan;A. Gittens, B. Yener, and M. Yung;Chen, Huiqiang, Tianqing Zhu, Tao Zhang, Wanlei Zhou, and Philip S. Yu;Ferrara, Emilio;Nesvijevskaia, A., Ouillade, S., Guilmin, P., & Zucker, J. D. ;Julien Ferry, Ulrich Aïvodji, Sébastien Gambs, Marie-José Huguet, Mohamed Siala;Xuebin Ren, Shusen Yang, Cong Zhao, Julie McCann, Zongben Xu;Samaneh Mohammadi, Ali Balador, Sima Sinaei, Francesco Flammini;Ferdinando Fioretto, Cuong Tran, Pascal Van Hentenryck, and Keyu Zhu;Kai Yao and Marc Juarez;Samsad Jahan, Yongfeng Ge, Elisa Bertino, Enamul Kabir, Hasan Mahmud, Zhonglong Zheng, Hua Wang;Aleksandra Nastoska, Bojana Jancheska, Maryan Rizinski and Dimitar Trajanov
+doi;;;10.1007/s10586-025-05802-2;10.1109/IC_ETC65981.2025.11141152;10.1109/ACCESS.2024.3413069;10.1016/j.inffus.2025.103657;10.1145/3645088;10.1145/3678181;10.1016/j.engappai.2025.113111;10.3991/ijim.v19i19.57619;10.1109/TAI.2025.3531326;10.1145/3712000;10.1145/3729216;"OpenReview ID:
+https://openreview.net/forum?id=q9nykJfzku";10.1016/j.giq.2022.101774;10.1109/ETNCC63262.2024.10767529;10.1145/3630106.3659024;10.1145/3546872;10.21437/SPSC.2024-1;10.1016/j.jiixd.2026.05.005;10.24963/ijcai.2025/1177;10.23919/FRUCT64283.2024.10749873;10.1109/tnnls.2025.3528321;10.18420/inf2024_02;10.1109/SP54263.2024.00243;10.1109/ACCESS.2022.3218715;10.1145/3606017;10.3390/sci6010003;10.1017/dap.2021.3;10.1111/coin.70113;10.1145/3650028;10.1016/j.jpdc.2024.104918;10.24963/ijcai.2022/766;10.1109/SaTML64287.2025.00052;10.1145/3800684;10.3390/electronics14132717
+Country;General Info;Countries of affiliations (name each country once);Pakistan, Korea;Algeria;South Korea;China;China;China;Ireland, Canada, Poland;Malaysia;Australia, Qatar, USA;Austria;China;Canada, Singapore;UK;India;Belgium, France, The Netherlands;China, (Hong Kong), USA;Denmark, Germany;Canada;Australia, China;Iraq, Ukraine;United States, Sweden;Germany;Canada, Finland;United States;Australia, China, United States;United States;France;Canada, France;China, United Kingdom;Sweden;United States;United Kingdom;Australia, China, USA; North Macedonia, USA
+Domain (free text);;What is the focus domain of this paper (e.g. “healthcare”, “education”, but can also be sth. like  “Federated Learning”)?;"Federated learning, 
+(Not specifically targeting medical field but using medical image datasets for benchmarking)";"Sentiment Analysis on Social
+Networks";Federated learning;"Communication-centric environments such as 6G, IoT, and multi-agent environments.
+Federated learning and split learning (fits low-resource environments such as IoT or edge).";"The domain is mostly computer vision where the author discusses safety-critical systems in autonomous driving and aircraft collision avoidance systems. 
+The paper also mentions areas such as malware detection and NLP. 
+However, this is a technical survey on DNN and not really a specific domain. ";The paper about federated learning;The focus is on foundational models in unsupervised learning (they also call it self-learning);"Federated learning with differential privacy; Internet of Medical Things (IoMT)";Machine learning;Differential privacy;Relaxed differential privacy;XAI;ML and NLP in Public administration;Blockchain, ML;PETs for ML;—;Speech processing;—;Federated Learning;Machine learning (general) with a focus on healthcare, finance, and criminal justice;Explainable AI;Privacy preserving machine learning;Machine learning;"Trustworthy machine learning
+";Federated learning;Machine learning (general);(Bank) Fraud detection (with either supervised or un-/semi-supervised learning);—;DP-enabled FL;Federated learning;Machine Learing (general);Supervised Learning;Differential Privacy (DP) applied across Machine Learning paradigms, including traditional Machine Learning (supervised classification/regression, unsupervised clustering/frequent itemset mining), Federated Learning (FL), and Deep Learning / Generative Adversarial Networks (GANs);Trustworthy AI, treated cross-industry. Explicit application sectors: finance, healthcare, public administration, and autonomous driving/robotics. Focus is on ML/AI systems generally, extending to foundation models / LLMs / generative AI in the future-directions section.
+Dataset (free text);;Please specify if the paper considers any specfic datasets?;CIFAR-10 dataset (this is a benchmarking image dataset), Also several medical image datasets that the author would provide upon requesting  ;"Sentiment140, Tweets Airline,
+and Tweets SemEval,  Kaggle toxic comments,
+movie reviews on
+IMDb or Amazon reviews , etc.
+(Amazon Earphone/PC reviews used to discuss the trade-off between performance and efficiency)";—;No;The paper does not do any empirical experiment, but they do report some of the work done from their references. They report different datasets. Computer Vision: ImageNet, MNIST, CIFAR-10, SVHN, COCO, VisualQA, EMNIST, Fashion-MNIST, and CelebA. ;No;No;—;—;—;MNIST, CIFAR;—;—;—;—;—;—;—;No (there is a dataset column in the sota comparison table but not really the focus);Empirical component with 25 benchmark datasets from healthcare, finance, and criminal justice;No;—;—;—;—;—;Experiment on a dataset about cheque fraud;—;None. This is a conceptual overview with no experiments or benchmarks.;—;—;—;Evaluated studies utilize benchmark real-world datasets including cod-rna, splice, medical datasets, transit smart card data, trajectory data, and social network graphs;"No own dataset (Data Availability Statement: ""No new data were created or analyzed""). Reviews tools/benchmarks that use datasets: TrustLLM (30+ datasets, 16 LLMs), IBM AIF360, Google What-If Tool, Microsoft Fairlearn."
+Model Lifecycle (free text);;Please specify if the paper considers any specfic phase in the model lifecycle?;Training and inference phases;preprocessing, extraction and selection, training/classification, and Evaluation;Training;I think the paper considers the phase of model training. The paper discusses the phase involving raw data input and parameter or partial-model exchange. So in the lifecycle, this could include the initial training phase or the retraining phase. ;The paper conisders pre-processing (data, feature extraction, etc.), in-processing (training, CV, weights, fine tuning, etc.), and post-processing (inference).;The paper conisders pre-processing (data, feature extraction, etc.), in-processing (training, CV, weights, fine tuning, etc.), and post-processing (inference).;Yes, it considers all phases, pre-in-post processing, which they call data creation and coration, model training and adaptation, deployment, and management ;Training;Mostly before or during training;Training;Training;Post-deployment;Deployment and usage;—;—;—;—;0;Yesn't (It considers different fairness strategies that apply during different phases);model evaluation and training;Not mentioning but depends on application ;No;Not defined but things discussed occur in pre-processing, training, and deployment;Not defined but things discussed occur in pre-processing, training, and deployment;Not defined but things discussed occur in pre-processing, training;Not defined but mostly pre-processing, training;Training/Deployment(classification task);Training;"Training is the main focus: local updates, clipping, noising, and aggregation per round (FedSGD, FedAvg, DP-SGD).
+Serving/inference is covered through black-box attacks on the final model.
+Fine-tuning of pre-trained LLMs, online FL over data streams, and post-deployment machine unlearning are discussed as challenges.
+";Training;Not defined but things discussed occur in pre-processing, training, and deployment/post-processing;Training;Spans three distinct pipeline stages: (i) Data Preprocessing / Collection (adding noise to raw inputs, spatial/temporal grid representations), (ii) Model Training (incorporating DP noise into gradient updates, loss functions, objective functions, or tree split decisions), and (iii) Inference / Finalization (output perturbation, post-processing guarantees);"Whole AI lifecycle. Explicitly maps risks ""across the AI lifecycle stages"" — design and development _ deployment _ monitoring. Bias discussed as arising at problem definition, data collection, model training, and deployment. Post-deployment issues (data/distribution drift) also covered. NIST AI RMF is described as spanning the ""entire AI system lifecycle."""
+Review type/method (free text);;What kind of review is this and how was evidence synthesized? ;"systematic literature review, 
+evidence synthesized by a grading framework";"Taxonomy, review of literature, The taxonomy was built through an open coding process
+applied to several comparison and survey studies";"Survey claims a systematic approach following PRISMA.
+By its research questions, it is a
+scoping review (authors do not call it that). No synthesis methodology reported.";"Survey paper (It is analysis of previous work, not a technical work by itself).
+The paper delves into multiple things:
+1- First, it does a qualitative comparison between FL and SL.
+2- They discuss the interrelationships, interdependencies, and trade-offs on three dimensions of such models (privacy, fairness, efficiency).
+3- They propose a classification framework to balance the three explored dimensions to better balance and leverage interrelations.";"This is a survey paper.  The paper focuses mainly on DNNs and provides examples of where the technology is most commonly used.
+From there, the paper organizes itself by first discussing the two main trade-offs (accuracy, robustness) by selecting themes to organize the survey. It first focuses on the definitions and mathematical definitions, then specific details of the theory of the techniques (theory), and then mathematical models or methods for verification of each. This leads the reader to understand the deeper background of what they aim to categorize as the themes of trade-offs. There, they choose to focus on methods to validate both goals simultaneously, where the authors discuss tradeoffs and potential solutions.
+The same theming is applied when introducing fairness as the third leg of the triage. ";It is a technical survey. They create 4 categories Privacy and Security, Robustness, Fairness, and Explainability;It is a survey paper;"Non-systematic review; no search strategy, selection criteria or review protocol reported. Synthesis: summary of each work..";"Non-systematic review; no search strategy, selection criteria or review protocol reported. Synthesis: summary of each work..";Systematic literature review. Search only on Scopus. Includes only papers with ≥10 citations. Does not reference a methodology.;Narrative literature review. No systematic search/selection reported.;Scoping review (PRISMA-ScR);"Systematic review (PRISMA)
+
+Synthesis: “During the qualitative synthesis stage, template analysis was conducted using a three-step analysis. In step one, an a priori template was developed …. In step two, each publication was coded …. … In step three, the results of the analysis were synthesised.”";"Non-systematic review; no search strategy, selection criteria or review protocol reported. Synthesis: summary of each work..";"Non-systematic review; no search strategy, selection criteria or review protocol reported. Synthesis: summary of each work..";"Non-systematic review; no search strategy, selection criteria or review protocol reported. Synthesis: summary of each work..";It calls itself “semi-review-perspective paper”;“Structured yet inclusive literature review”. Six databases, unspecified search string, I/E criteria mentioned. No PRISMA or formal quality assessment.;Literature survey (not stated how synthesized);"Systematic literature review
+Synthesis: selected based on relevance to  bias mitigation
+techniques, fairness metrics, and empirical applications in
+machine learning
+
+Semi-structured interviews with AI practitioners, data scientists, and ethicists from different domains";"Systematic literature review
+Synsthesis: ""focus exclusively on
+materials that offer concrete, high-level analyses of FairXAI
+from algorithmic, user, and hybrid perspectives. ...
+applicable to general domains such as recommendation sys-
+tems, natural language processing (NLP), computer vision, and
+credit scoring"" (Section IV)";"Systematic literature review
+Synthesis: ""collecting the trade-off
+dimensions most apparent in the literature and constructing a classification of PPML-
+methods and their combinations to show the impact of each configuration on the
+different trade-off dimensions with reference to the literature"" (Introdcution)
+""primary inclusion criterion during
+filtering is articles being a survey or concrete utilization of PPML techniques"" (Methodology)
+""focus group of 6 information
+systems experts then discusses the trade-off dimensions"" (Methodology)";"Literature Survey
+Synthesis: ""We selected papers on various interactions using Google Scholar, focusing on those published in top-tier venues.
+Next, we examined their citations and related work to uncover additional works. We use existing surveys to confirm that our coverage is reasonable."" (4.3)";"Literature Survey
+Synthesis: Not stated";"Literature Survey
+Synthesis: Not stated";"Narrative, nonsystematic review.
+
+Abstract claims a “systematic literature review”, but no search strategy, databases, time window or I/E criteria are reported.";"""state-of-the-art review""
+Synthesis: not stated";Literature review. No systematic methodology.;"High-level narrative review. No systematic search, databases, or inclusion/exclusion protocol reported. The authors say they ""systematically review the advances"" but only in the sense of a categorized overview.";"Systematic literature review. References two methodologies.
+
+No systematic synthetisation method. Data extraction sheets were created for all selected papers and collected in an Excel sheet.";Survey (they don't provide any further information);"Systematic literature review
+Synthesis: 
+""investigation focuses on scientific articles that satisfy both of the following conditions:
+1) They apply DP to supervised ML processes, whether during training or other stages of the ML pipeline.
+2) They evaluate fairness issues by examining the model performance disparity across different groups within the data, before and after DP, and/or by studying strategies that mitigate such disparity.""
+
+Exact search query in Appendix if needed";Systematic Literature Review (SLR);Narrative / comprehensive literature review (non-systematic). No stated search string, databases, PRISMA flow, or inclusion/exclusion protocol. Evidence synthesis = qualitative narrative + a comparative analysis of frameworks/standards (§5.2) + illustrative real-world case studies (§6). Guided by two questions: (i) how to systematically measure trust across the AI lifecycle, and (ii) what trade-offs arise when optimizing different trustworthiness dimensions.
+Protection goals (free text);RQ1 ;What protection goals for ML models have been reviewed in this survey?;"energy consumption and model accuracy, 
+energy consumption and scalability,
+privacy preservation and energy optimization (exact text: differentially private energy-efficient FL, are also explored for their potential to balance privacy preservation with energy optimization),
+communication–accuracy (see equ. 7 for quantifying this trade-off)";"model performance,
+computational expenses, and interpretability";Privacy, Fairness, Accuracy, Robustness;"As per the problem definition, the goals are:
+1- protecting the privacy of both row data and model gradients and parameters.
+2- Fairness, in this context, is defined as the unfair distribution of data among participants, computational load, and overall contribution from each party.
+3- The efficiency of the communication overhead and model performance. This is due to the fact that in the context of ML and FL, models or model parameters are transferred over the network. ";Accuracy, robustness and fairness. ;The paper talks about trustworthiness, but they define it as a product of privacy and security, robustness, fairness, and explainability. The authors define all this and say if an FL model has those, then it is trustworthy  ;The goal is trustworthiness, which they define as robustness, generalization, understandability, transparency, fairness, privacy,  stewardship, and security;"Privacy; Utility";"Privacy; Fairness";"Privacy; Utility; Fairness; Security";"Privacy; Utility; Efficiency (implicitly)";Privacy, Explainability;"Accuracy; Fairness; Privacy (= confidentiality); Data accessiblity; Accuracy; Accountability; Automation; Augmentation
+
+Not framed as trustworthiness, but “ethical tensions of fairness, transparency, privacy, and human rights”
+";I’m not even sure;"Fairness
+Privacy";"Safety & Robustness
+Nondiscrimination & Fairness
+Explainability
+Privacy
+Accountability & Auditability
+Environmental Well-being";Privacy, Fairness;Privacy (only DP), Utility, Explainability;"Fairness (Client-level, Group, Performance Distribution, Good-Intent, Contribution, Regret Distribution and Expectation Fairness)
+Accuracy
+Privacy
+(Model) Generalization
+Utility";Bias, fairness, accuracy (performance);"Fairness, explainability 
+For explainability there are XAI techniques, which are categorized in either intrinsic or post hoc explainability (argubably a sub goal each) (Sect III)
+Accuracy";"Privacy
+Utility 
+Effort
+Fairness
+Transparency";"Security
+Privacy
+Fairness";"Robustness
+Fairness
+Privacy
+(Accuracy)";"Privacy
+Fairness
+(Accuracy)";Fairness;"Accuracy
+Interpretability
+(human-in-the-loop)";Interpretability, Fairness, Privacy;"Privacy is the primary goal: protecting training data from indirect inference through membership inference, property inference, class-representative inference, and gradient-based reconstruction.
+Confidentiality is treated as a distinct, complementary goal.
+Robustness, fairness, and the right to be forgotten appear as further goals in the challenges section.
+Utility (model accuracy) is the quantity being protected against privacy loss.";Privacy, Performance;"Fairness
+Privacy
+(Accuracy)";"Fairness
+Privacy";Privacy, utility/ accuracy, robustness;"Core five ""components of AI trustworthiness"": Fairness, Transparency, Privacy, Accountability, Security (Figure 1). Additional evaluated dimensions: Accuracy/Reliability, Robustness, Explainability. Umbrella concept: Trustworthiness (validity, reliability, transparency, accountability, privacy, fairness). Future-directions section adds LLM/GenAI principles echoing TrustLLM's eight: truthfulness, safety, fairness, robustness, privacy, machine ethics, transparency, accountability."
+Protection goals definitions (free text);;How this paper defines the protection goals it discusses?;No;Not Defined;—;"Yes, they state that in ML it is necessary in terms of the environment and the problem definition. So they define privacy, fairness, and efficiency in the context of FL and SL in section 4.1. 
+In addition, in section 4.3, the formal definitions are presented. ";"
+Accuracy: Is defined by two differnet concepts, 1. Generalization:  ""It refers to the ability of a model to extract knowledge from limited training data to make correct predictions for previusly unseen data samples"". 2. Performance: This is defined by the performance metrics (F1, accuracy, AUC, etc), and the loss function (MSE, MAE, cross entropy, etc)
+Robustness : ""refers to the ability of an algorithm or a system to deal with unexpected situations. When this notion is transposed into deep learning, it refers to the ability to tolerate perturbations that might affect the functionality of the deep learning model. It can be divided into two types, i.e., training robustness and adversarial robustness. Training robustness, as mentioned in the previous section, describes how the learning algorithm A deals with the perturbation of training configurations. Adversarial robustness refers to maintaining reliable predictions of the deep neural network with respect to the perturbed input data. In this section, we considered adversarial robustness in the classification task."" 
+Fairness:  ""in machine learning refers to the equalization of a model’s behavior across groups with different protected attributes such as gender, age, or race. It is important to note, however, that there is no universal definition of fairness in the field of machine learning. Instead, researchers have proposed various definitions to address the many complexities associated with this concept.""";In Section 1 they have a list of the defintions;Robustness, generalization, understandability, transparency, fairness, privacy, stewardship, and security. They are defined in Table 3 and 4;—;"Privacy: Westin-like definition of control over data (“Information privacy refers to an individual’s right to maintain a certain level of control over how their personal data is gathered and utilized”).
+
+Fairness: Two core fairness principles, often identified as “disparate impact” and “disparate treatment”, are observed in this context. Disparate treatment acknowledges that unjust behaviors toward individuals due to their protected attributes, such as race, are unacceptable. Disparate impact pertains to practices that inadvertently disadvantage a protected group, even though the policies implemented by organizations appear neutral on the surface.
+
+Later, privacy and fairness are defined in terms of various metrics (as this is a survey, the paper does not adopt one single definition of fairness)";—;—;"XAI: “AI systems that can explain their rationale to a human user, characterize their strengths and weaknesses, and convey an understanding of how they will behave in the future” (DARPA’s XAI program)
+Privacy: “the concept of information privacy … refers to the ability of individuals to exert control on their own data” (Curzon et al.) and is defined as the “claims of individuals that data about themselves should generally not be available to other individuals and organizations, and that, where data is possessed by another party, the individual must be able to exercise a substantial degree of control over that data and its use” (Clark)";—;—;"The paper nicely distinguishes privacy from data protection, but does not explicitly state which definition it is working with. Maybe we stick with this quote: Privacy “refers to the reasonable expectations that information stays within a place and space that individuals can control” and has the goal to “shield… individuals from interferences into their private sphere, thus against illegitimate and excessive uses of power”
+
+Fairness in this paper encompasses  “the problems of bias, discrimination, social injustices and market power imbalances”, where bias = “computer systems ‘systematically and unfairly discriminate against certain individuals or groups of individuals in favour of others’” and social justice = “the fair treatment and equitable status of all individuals and social groups within a state or society”";"Overarching theme trustworthy AI: “programs and systems built to solve problems like a human, which bring benefits and convenience to people with no threat or risk of harm.”
+
+Safety & Robustness: “stable and sustained high accuracy under the worst circumstances without any vulnerability”, “accurate output consistent with the ground truth as much as possible”, and “robust to changes so that perturbations would not affect the model outcome”
+
+Non-discrimination & Fairness: (Discriminatory) bias = “an algorithm’s unfair behaviors toward a certain group or individual”. Fairness = “the absence of any prejudice or favoritism toward an individual or a group based on their intrinsic or acquired traits in the context of decision making”
+
+Explainability: “the degree to which a human can understand the cause of a decision”. “An explainable model indicates that additional (post hoc) explanation techniques are adopted to help humans understand why it made a certain prediction/decision that it did.”
+
+Privacy: “safety of private and sensitive information carried by the data and models”
+
+Accountability & Auditability: Accountability = “a clear responsibility distribution, which focuses on who should take the responsibility for each impact of AI-based systems”. Audit = “an independent evaluation of conformance of software products and processes to applicable regulations, standards, guidelines, plans, specifications, and procedures”";"Fairness
+– “no universally agreed upon definition or understanding of fairness”
+– “Equalised odds, equal opportunity, demographic parity, treatment equality, test and counterfactual fairness are commonly employed fairness metrics”
+
+Privacy
+– “there is no singular, universally accepted definition of privacy”
+– Paper does not define privacy";"Privacy: equals DP in this paper and is defined as “the strength of privacy protection, commonly controlled by the privacy budget _ in DP.”
+
+Explainability: The degree to which explanations E(x) accurately reflect the true decision logic of the model f(x). In practice, this is assessed through measures such as attribution consistency, stability, or local faithfulness.
+
+Utility: is equated with accuracy. “The predictive performance of the model on its target task, often measured by accuracy or loss-based metrics such as U = 1 _ L(_), where L(_) denotes the expected prediction loss of a model parameterized by _.”";"Defines different fairness notions in regard to Federated Learning (Section 2.1)
+Accuracy not defined directly (defined as part of a formula for Average Variance in 3.1), but in 4.1 discussed as model performance
+Privacy not defined directy, but discussed in 4.2 as privacy risks (chance of breaches or exposure of sensitive data) 
+Model generalization refers to the ability of
+a model to perform well on unseen data (4.3)
+Utility focuses on maximizing the overall system performance, e.g., accuracy, efficiency, or convergence (4.4)";Not defined;"explainability refers to models that are complex and require support for humans to understand them... (Introduction)
+
+The concept of fairness can be categorized into two main groups: group fairness, which treats different groups equally, and individual fairness, which aims to provide similar decisions to similar individuals (Section II). There are more sub categories as metrics (with a mathematical definition) in Table I
+
+Intrinsic explainability: ability of an AI system to provide explanations for its decisions
+or actions in real time (Sect III)
+
+Post-hoc explainability: providing
+explanations after the AI system has made its decisions or
+action (Sect III)";0;"Section 2.2 defines the sub-categories of the three ""goals"" (categories of risks)
+
+Security: evasion, poisoning, theft
+Privacy: inference and data reconstruction
+Fairness: f_ ’s discriminatory behaviour for different sensitive subgroups (there are some examples with formulas, but not on a general level)";"Robustness: model-fitting procedures robust to errors in the data, and the fact that model misspecification errors from fitting simple models to complex phenomenon are exacerbated by non-robust model-fitting procedures. Addtionally, adversarial robustness, to reflect the vulnerability of machine learning models to imperceptible perturbations of their input (1A)
+
+Fairness: Individual fairness ensures that similar x are assigned similar outcome. Group fairness quantifies and explains fairness in a manner that lends itself to multiple domains of application (1B)
+
+Privacy: differential privacy (1C)";"Privacy: "" Although raw data never leave
+the device, the uploaded gradients/parameters still carry local information. Therefore, a trained model could hold the client’s data distribution. Consequently, an adversary can infer information about what data are included in the training set or, even worse, reconstruct the training data"" (1.1)
+
+Fairness:  ""refers to reducing the model’s bias towards disadvantaged groups"" (1.1)
+""To date, researchers have proposed several definitions of fairness;
+[...] These definitions vary from scenario-to-scenario, and it is unlikely
+that there will ever be one particular definition of fairness that fits all circumstances"" (2.4.2)";"""Fairness in AI is a complex and multifaceted concept that has been the subject of much debate in both the academic and industry communities. At its core, fairness refers to the absence of bias or discrimination in AI systems"" (5.1)";"Accuracy: 
+Not defined but it is used in the traditional ML way (predictive accuracy)
+
+Interpretability: 
+""The quality with which a model can explain its decision is referred to as
+“descriptive accuracy"""" (2.3.5)
+
+";"Fairness
+– Group fairness: “a given statistical measure has similar values between several subgroups”
+– Individual fairness: “similar individuals should be treated similarly”
+– Causal fairness “analyze[s] the causal relationships between sensitive features, non-sensitive ones and the target decision
+
+Explainability: not defined
+Privacy: not defined";"Confidentiality: restricting unauthorized access to information via cryptography or TEEs. The paper states that privacy is “essentially orthogonal” to it, because the final model still leaks.
+Robustness: resilience to failures (client dropouts) and attacks (poisoning, Byzantine, backdoor) by misbehaving participants.
+Fairness: mitigating unintended bias against individuals or subgroups with heterogeneous data.
+Utility optimization: improving model utility as much as possible for a given privacy guarantee.";"Privacy: not defined, I would say it mostly deals with confidentiality as the paper looks at federated learning
+
+Performance: evaluated in terms of learning (metrics s.a. accuracy, convergence), utility (“the effectiveness or performance of a model”, “the model’s value and relevance in achieving desired outcomes”), and overhead (“computational and communication burdens incurred during the learning process”).";"Fairness: Notions of individual and group fairness
+Privacy: Differential Privacy";"Fairness (see II(C)):
+""Individual fairness imposes that similar individuals receive similar treatment by the model. Group fairness requires that model performance should be equitable across demographic groups defined by protected attributes such as race, gender, or socioeconomic status""
+
+Privacy: ""Privacy in supervised learning often refers to protecting sensitive information in the training dataset, including information about the individuals who contributed to the training dataset with their personal data"" In practicie they use: Differential Privacy (see II(B))
+";Privacy is defined formaly via DP;"- Fairness: cornerstone ensuring AI avoids/minimizes bias to prevent discriminatory outcomes; equitable treatment across demographic groups. - Transparency: openness and clarity in decision-making so users understand how predictions are generated; extends to system-level (whole lifecycle, not isolated algorithms). -Privacy: safeguarding user data from unauthorized access + secure handling; also autonomy and identity (control over profiling), informational self-determination. - Accountability: clear attribution of responsibility for AI decisions; recognition of authority and limitation of power; sociotechnical dimension across stakeholders. - Security: protection against vulnerabilities/malicious attacks, safeguarding integrity, confidentiality, and privacy. - Robustness: ability to maintain consistent performance under diverse/challenging conditions (adversarial and natural"
+Protection techniques / mechanisms (free text);;Which technical approaches are reviewed for satisfying these goals?;"The entire Section 3.1 answering that.
+They consider techniques to enhance energy efficiency in FL: 
+FedGrid, Sparse Federated Learning, Federated pruning, Deep learning-based optimization, Hierarchical Federated Learning, Asynchronous Federated Learning, Quantization-aware Federated Learning, Knowledge distillation";SVM, Random Forest, CNN, RNN, LSTM, BiGRU, BERT, XLNet, GPT, ArabBERT, BiGRU-BiLSTM hybrid framework;Privacy: Federated learning;"Privacy: Differential privacy, Homomorphic encryption, Secure multi-party computation, Secure communication channel protocol, blockchain, zero-knowledge proof, TEE. 
+Fairness: Multi-task learning, Fairness regularization, Incentive and reward-based schemes,  load balancing,  distributed split learning framework, FedHEAL.
+Efficiency: Model compression, Heterogeneity-aware learning, Multi-model fusion, high-efficiency parallel split learning algorithm, SCAFFOLD algorithm";"Table 9 presents some of the technical solutions, but only between accuracy and robustness. But they do not have any for fairness explicitly (at least as far as I have seen). 
+However, those are not so much technical solutions, other than adversarial learning, they provide quite a technical algorithm or solution that presents a potential method of either training, data-processing, that limits the effect of one goal on the other. ";"Figure 1 presents the technical approaches for each of the 4 goals. 
+ Then in Sections 3.2, 4.2, 5.2, 6.1, and 6.2 the technical soultions are described in more details.";They do not really specify too many technical approaches, but in section 4.1.2  they talk about techniques in the pre-processing phase, then in sections 4.2 and 4.3 they talk about different approaches in the in and post processing. ;"Federated learning with differential privacy:
+– Adaptive privacy budgeting
+– Client selection strategy [what is that?]
+– Gradient clipping
+– Noise scaling";"Privacy: Differential privacy, homomorphic encryption
+Fairness: A number of techniques are mentioned, but not all are examined.
+In supervised learning:
+– Preprocessing strategies: reweighting, representation learning, label alteration
+– In-processing strategies: regularizers and constraints, adversarial learning, reweighting
+– Post-processing strategies: transformation, thresholding
+In unsupervised learning:
+– Preprocessing strategies: Fairlet decomposition, data augmentation
+– In-processing strategies: Regularizers and constraints, alternating objective
+– Post-processing strategies: Data perturbation, LP formulation
+In reinforcement learning
+– Only preprocessing strategies: reward modification, action constraint, algorithmic modifications";Differentially private deep learning;"Relaxed Differential Privacy, categorised into
+– Naive Relaxation Differential Privacy (NRDP)
+– Divergence based Relaxation Differential Privacy (DRDP)
+– Hypothesis testing based Relaxation Differential Privacy (HRDP)";"See Table 3 on p. 25:
+– DP (both for outputs and explanations)
+– Cryptography
+– Anonymisation
+– Perturbation
+– Federated learning (Fed-XAI)
+– A number of “non-standard techniques”";—;—;"Data Obfuscation: anonymisation, pseudonymisation, tokenisation, masking, generalisation, synthetic data, differential privacy
+Encrypted data processing: homomorphic encryption, multi-party computation, privacy set intersection, trusted execution environments
+Federated and distributed analytics: federated learning, distributed analytics";"Robustness: Robust Optimization/Adversarial Training, Certified Defense, Detection. [All these techniques focus on adversarial attacks.]
+
+Non-discrimination & Fairness: various techniques (Table 3)
+
+Explainability: Explanations (model-intrinstic vs post-hoc, local vs global, gradient-based vs pertubation-based vs others)
+
+Privacy: Differential privacy, federated learning, confidential computing (Trusted execution environments, secure multi-party computation, homomorphic encryption)
+
+Environmental Well-being: Model compression, adaptive design, specialised hardware design";Anonymisation, Differential privacy, Homomorphic encryption, Federated learning, Attribute-specific data collection;"Privacy: Differential privacy
+
+Explainability: techniques are merely reviewed, but mentioned techniques are local post-hoc explanations, gradient-based techniques, global explanations, counterfactual explanations
+";"Fairness: 
+Model Performance-Oriented Approaches: 
+fairness-aware aggregation (FedHEAL, FairFed), model personalization (ShapFed-WA, DBE), optimization based stragegy (FedISM/FedLF), performance evaluation (EAB-FL, AGLFOP) 
+Capability-Oriented Approaches: 
+fair participant selection (FairFedCS, RBCS-F), fair resource allocation (FEEL, q-FFL), fair incentive mechanism (Rank-Core-Fed, RRAFL)
+
+Other goals (trade-offs) are just references to other papers investigating these trade-offs";Bias mitigation: reweighting, data augmentation, semi-supervised learning, fairness constraints;"Intrinsic explainability: Interpretable structure (decision trees, rule-based models, linear models, ...)
+Post hoc explainability: surrogate models
+
+XAI: generalized linear models (GLM), tree ensemble models, feature relevance estimation, model simplification, visualization techniques, Local interpretable model-agnostic explanations (LIME), shapley additive explanations (SHAP), coalition game theory, local gradient 
+
+FairXAI: Fair representation learning (FRL)
+
+They have plenty more examples of approaches (partly based on what I wrote above) but I don't think we need that much...";"evaluated by an expert group in relation to their impact on the 5 goals used above:
+k-anonymity
+differential privacy
+homomorphic/functional encryption
+secure multiparty computation
+trusted execution environment
+federated learning
+knowledge transfer 
+Further evaluation on combinations of techniques:
+FL + DP
+FL + HE
+FL +  HE + DP
+FL + SMC
+FL + k-Anon
+FL + KT
+FL + TEE
+HE + DP
+SMC + DP";"See Section 2.3:
+Securitry: adversarial training, outlier removal, watermarking, fingerprinting
+Privacy: differential privacy, attribute privacy, distribution privacy
+Fairness: group fairness, explanations";Causal machine learning;"Privacy:
+Cryptographic Approach:
+secure multi-party computation
+homomorphic encryption
+Perturbation Approach:
+differential privacy
+additive perturbation
+multiplicative perturbation
+see 5.3
+Using a surrogate model to preserve privacy
+Privacy through secure aggregation 
+
+Fairness: 
+Achieve fairness based on statistics
+Fairness through agnostic learning
+Calculate fairness violations locally";"Bias mitigation: 
+oversampling
+undersampling
+synthetic data generation
+model selection (choose models which prioritize group/individual fairness)
+
+Fairness: 
+Application of group and/or individual fairness";"Interpretability:
+Intrisically interpretable models
+post-hoc specific models
+post-hoc model-agnostic methods";"Fairness: the paper does not mention a specific technical approach, but lists the categories pre-processing, post-processing, and in-processing methods
+
+Explainability: the paper does not mention a specific technical approach, but lists the categories example-based, counterfactual, feature-based, gradient-based, and perturbation-based explanations
+
+Privacy: mentions k-anonymity, _-diversity, t-closeness, DP";"FL itself: no raw-data sharing, using FedSGD and FedAvg.
+Cryptography/hardware: homomorphic encryption (HE), functional encryption (FE), secure multiparty computation (SMC), trusted execution environments (TEEs), secure aggregation, and secure shuffling.
+DP mechanisms: Output, input, objective (functional mechanism), and gradient perturbation. DP-SGD with per-sample clipping, Gaussian noise, and a moments accountant. DP-FedAvg and DP-FedSGD (client-level, trusted server). LDP noise before aggregation, and LDP over peer-to-peer decentralized FL. DDP via the encoder-shuffler-aggregator (ESA) shuffle model or secure aggregation with discrete noise (binomial, Poisson, discrete Gaussian, Skellam).
+Heuristic defenses (no rigorous guarantee): regularization, model compression/sparsification, and weight quantization.
+Utility optimization: DP side: clipping-bound estimation, noise-distribution optimization (staircase and discrete noise), privacy-loss composition (moments accountant, RDP, correlated noise, tree aggregation, amplification-free DP-SGD), and intrinsic DP (noise-free, via sketching or distillation). FL side: update-frequency reduction, parameter compression (top-k, sampling, projection), and client sampling.
+Tools: PySyft, FedML, PaddleFL, FATE, LEAF, Sherpa.ai FL, TensorFlow Privacy/Federated, and Opacus.";"For privacy:
+– Encryption-based: SMPC, HE
+– Perturbation-based: DP
+– Blockchains
+– Hybrid mechanisms, e.g. HE+DP";"Per definition... implementations for:
+Individual fairness
+Group fairness
+Differential privacy";"DPSGD-F: Set different clipping thresholds for different groups
+Adjust instance influence dynamically with self-adaptive DP mechanism
+FairDP: Train separate models for separate groups
+DPSGD-Global-Adapt: Align the direction of clipped gradients
+Use PATE (an alternative DP algorithm) instead of DP-SGD
+Equalize terms contributing to excessive risk across all groups
+
+Conduct a model architecture and hyperparameter search
+Design a PAC learner considering both fairness and privacy
+
+Apply Counterfactual Data Augmentation technique
+
+Implement decision boundary fairness constrain";"Core noise mechanisms: Laplace (_-DP, numeric queries), Gaussian ((_, _)-DP, high-dimensional), Exponential (categorical or utility-scored selection). See Table 2.
+DP types: general (central) DP, local DP (LDP), personalized DP (__p-DP), Rényi DP, zCDP, Bayesian DP, Gaussian DP/f-DP.
+Composition: sequential and parallel.
+Budget allocation: static/fixed, dynamic, adaptive, greedy.
+Algorithmic techniques: gradient clipping, DP-SGD, Rényi/moments accounting, objective and output perturbation, sparse vector technique (SVT), reinforcement learning or POMDP for adaptive _, compressive sensing plus adaptive LDP (CAFL), homomorphic encryption combined with DP (AppFed), and secure aggregation.
+Per-domain algorithms: Federated learning (Table 4): DPFL-SR, CAFL, FedEDP, AppFed, LDPFL, A-DPFL, FedFR-ADP. Classification (Table 5): DP random forest, decision tree and ensemble variants. Clustering (Table 6): ADPK-Means, BPM, DP-DBSCAN, Diff-BIRCH, DP fuzzy C-means and others. Frequent itemset mining: DP-Eclat, PrivSuper, DPcode. GANs (Table 7): RDP-GAN, DP-BEGAN, DP-CTGAN, PPGAN, GANobfuscator, DP-TrajGAN. Neural networks (Table 8): ADLM, DPAGD-CNN, DPSaab, IdentityDP, PPSA, AdaBias.
+Libraries: Opacus and TensorFlow Privacy, and IBM Diffprivlib.
+";"- Explainability/Transparency: LIME, SHAP (Shapley values), Grad-CAM, Guided Backpropagation, counterfactual explanations, GAMs, intrinsic vs. post-hoc methods. - Fairness: pre-/in-/post-processing bias mitigation; fairness constraints; lightweight algorithms; toolkits (IBM AIF360, Google What-If Tool, Microsoft Fairlearn); metrics (demographic/statistical parity, equal opportunity, Gini coefficient, Kolmogorov–Smirnov test). - Privacy: Differential Privacy (DP), Federated Learning (FL), Homomorphic Encryption (HE), Secure Multi-Party Computation (SMPC), k-anonymity / l-diversity / t-closeness, data masking/anonymization, ""goldfish loss,"" dropout/weight decay; privacy metrics (Privacy Risk Scores, Membership/Attribute Inference Resistance, Privacy Leakage Metrics). - Security/Robustness: adversarial training, data sanitization, randomized/deterministic smoothing, certified robustness (L0/L2/L∞ norms, OOD detection, noise tolerance). - Frameworks/standards: NIST AI RMF, AI Trust Framework & Maturity Model (AI-TMM), ISO/IEC standards, EU AI Act, IEEE P7001 / Ethically Aligned Design, BS 8611:2016, TrustLLM benchmark"
+Trade-offs & interactions (free text);RQ2;"How do existing surveys define 
+trade-offs among the techniques deployed to satisfy these goals? For example, DP affects security, fairness, etc.";Table 3 answers this ;"High-performing models (Transformers) are noted to be computationally intensive and unsuitable for real-time or resource-constrained environments (trade-off between
+performance and efficiency)";"FL _ Fairness
+– Federated learning requires efforts to ensure unbiased learning when it comes to e.g. client selection, local model updates, data size, data quantity
+– “it is still very challenging to select suitable clients in different FL environments”
+
+FL _ Accuracy
+– Data poisoning: “In FL, there is no central authority to validate each client’s data, and therefore, [compromised] data can poison the global model.”
+– Model poisoning: “model poisoning corrupts the local models, compromising the FL training procedure”
+
+FL -> Robustness
+– “The distributed nature of FL makes it vulnerable to attacks such as sniffing, spoofing, interception, privacy leakage, data and model theft, client dropout, and aggregation manipulation”";Section 5.1 discuss this but in somehow loose terms.;"Yes, Section 4.3 discusses the relationship between accuracy and robustness.
+";They do not really define trade-offs, they merely mention them under each section where the solutions are described.;It does not really;"Differential privacy
+– Accuracy: “Uniform noise injection in diverse datasets can imbalance the privacy-utility trade-off, degrading model accuracy or leaving sensitive data vulnerable to attacks.”
+– Device constraints: “resource-limited devices cannot implement advanced techniques like differential privacy, causing imbalances in privacy and utility”
+– Communication: “Additional communication increases energy use and bandwidth in resource-limited IoMT devices, affecting performance and delaying real-time healthcare processing”
+– Scalability: “Techniques like DP and FL require significant computational and communication resources. Secure multiparty computation (SMPC) and homomophobic encryption (HE) add complexity, leading to delays in low-power devices and bandwidth-constrained networks”
+
+More fine-grained (Table 2):
+– Adaptive privacy budget allocation: “While effective, its implementation can increase computational complexity”
+– Gradient clipping: “excessive clipping can distort gradient updates, impacting model accuracy”
+– Noise scaling: “noise scaling can introduce variability in privacy guarantees, particularly in IoMT networks with fluctuating client participation”
+– Reinforcement learning: “minimizes the inclusion of low-quality updates and improves global model performance. However, its reliance on learning policies can increase system overhead and complicate scalability”
+– Pruning, quantisation: “effective in reducing overhead, they may lead to slight accuracy drops, necessitating careful parameter tuning to maintain performance”
+– Personalised differential privacy: “maximizes utility while ensuring strong privacy for sensitive datasets. However, implementing PDP in IoMT systems with large-scale, heterogeneous clients can introduce fairness concerns and computational burdens”";"Fairness algorithms _ Privacy
+“Fairness-aware algorithms can indirectly enhance privacy by mitigating disparate impacts on individuals based on sensitive attributes”:
+– “fairness constraints such as equalized odds effectively mitigate [attribute inference] attacks”
+– (calibrated) equalised odds, adversarial debiasing, learning fair representations, and variational fair autoencoder are named as potentially privacy-enhancing fairness algorithms
+
+PETs _ Fairness
+“Privacy-preserving techniques, by limiting sensitive information, can indirectly promote fairness and prevent discrimination”:
+– DP and HE can increase fairness by mitigating information disclosure
+– “exponential mechanism for DP can also achieve fairness when used as a postprocessing approach”
+
+DP-SPGD _ Fairness
+– DP-SGD can “amplif[y] bias toward more represented classes” [referencing Bagdasaryan et al., the same source as “Recent Advances of Differential Privacy in Centralized Deep Learning: A Systematic Survey”]
+
+Fairness _ Privacy
+– “while fairness constraints reduce bias, they increase vulnerability to membership inference attacks, particularly for underprivileged subgroups”
+– “promoting individual fairness among nodes [in node classification using GNNs] … adversely affects edge privacy measured by link prediction attacks”";"Privacy–Utility
+Privacy–Fairness
+Privacy–Security";Privacy–Utility;"DP affects accuracy
+– Still, the paper presents a number of techniques which maintain good accuracy in their use cases
+
+Cryptography affects transparency
+– “It is essential to implement cryptographic protocols in XAI system components in the right use cases to complement other privacy preservation techniques or when other techniques are infeasible or costly.”
+– “In XAI, these techniques have seen limited application in interpretable and example-based systems.”
+
+k-anonymity affects accuracy
+“While higher values of k enhance privacy, explainability may be adversely affected”
+
+Perturbation affects explainability
+– “Nevertheless, large magnitude noise can degrade the usefulness of explanations, hence perturbations should be carefully calibrated to minimize any adverse impact on explanation quality.”
+
+Fed-XAI insufficiently protects privacy
+– “Fed-XAI presently cannot guarantee privacy preservation through XAI components and further research to develop strategies to stem inadvertent privacy leakage through explanations is essential”";"Five AI tensions:
+– automation vs augmentation
+– nudging vs autonomy
+– data accessibility vs security and privacy
+– predictive accuracy vs discrimination, biases and citizen rights
+– predictive accuracy vs transparency
+– accountability vs gaming the system";—;"Privacy–Fairness
+Privacy–Accuracy";"Robust Optimization/Adversarial Training _ Robustness
+– but “longer training time, natural accuracy and robust accuracy trade-offs, and robust overfitting issues” and “there are several studies making efforts to improve standard adversarial training”
+
+Adversarial training _ Privacy
+– Models trained with adversarial defense approaches “are more likely to expose sensitive information in training data via membership inference attacks. The reason behind this is that models trained to be robust to adversarial examples typically overfit to training data, which makes training data easier to be detected from models’ outputs.”
+
+Adversarial training _ Fairness
+– “adversarial training can introduce a significant disparity of performance and robustness among different groups, even if the datasets are balanced”
+
+Certified Defense _ Robustness
+– but “requires considerably greater computation resources, which is a challenge in practice”
+
+For Non-discrimination & Fairness: A number of techniques are mentioned (Table 3), but merely any of these is examined in detail. Particularly, no profound trade-offs (such as “technology T is good for goal X, but bad for goal Y”) are mentioned.
+
+For Explainability: same as for Non-discrimination & Fairness.
+
+Differential privacy _ Utility: “For models with a large number of trainable parameters, the differentially private models degrade the utility drastically … Various subspace methods have been proposed … and they have been shown to increase the utility significantly.”";"Anonymisation _ Fairness
+– “anonymization techniques can hinder bias detection by removing sensitive attributes essential for identifying bias”
+
+Differential privacy, Homomorphic encryption, and Federated learning all impact Fairness
+– “application [of DP] during model building can impact related biases such as aggregation or learning bias”
+– What a stupid sentence, unfortunately, the authors do not specify WHAT kind of impact they mean.
+– “applying homomorphic encryption limits the operational and architectural choices of the model which can influence learning bias”
+– “Federated learning has been shown to influence fairness due to general underlying biases, party selection and the propagation of bias in other domains”
+
+Attribute-specific data collection _ Privacy
+– “Incorporating sensitive attributes into datasets is thus vital for creating more inclusive and equitable speech processing systems. … Attribute-specific data collection and processing raises technical, ethical and legal concerns and can be in conflict with data minimization requirements.”
+
+Fairness metrics _ Privacy
+– “fairness constraints widen the difference in privacy risks among the subgroups, with the underprivileged groups facing higher privacy risks in terms of successful membership inference attacks”";"DP-SGD _ Explainability: DP-SGD distorts gradients. In more detail, the paper lists these reasons:
+– “Gradient-based explanation methods depend directly on model gradients. Noise introduced during DP training propagates into attribution scores, leading to a low Signal-to-Noise Ratio (SNR) in explanations”
+– “[Perturbation-based] methods such as Occlusion or LIME do not rely on internal gradients but estimate explanations by averaging model responses over multiple input perturbations. This averaging can smooth out DP-induced noise, making explanations appear more stable. However, such stability may mask underlying distortions, as DP noise is averaged rather than removed, potentially reducing the sensitivity of explanations to meaningful feature changes”
+– “DP-trained models tend to rely on more robust, low-frequency patterns, causing explanations to shift away from semantically relevant regions. This effect is described as localization drift ….”
+
+Explainability can support DP learning:
+– “Transparent models often have fewer parameters or simpler functional forms, reducing the sensitivity of gradients and allowing lower DP noise for the same privacy budget”
+– “Models designed with interpretability in mind tend to exhibit more stable explanations under DP noise than deep models trained with DP-SGD alone”
+– “Feature importance estimates provide task-relevant priors, enabling DP mechanisms to allocate noise where it matters least for utility”
+
+DP _ Utility: the paper states that “DP reduces accuracy”
+";"Doesn't discuss trade-offs related to the techniques.
+References papers that try to address these trade-offs in their own way and highlights gaps (Section 4)";"Fairness - performance
+
+bias mitigation - fairness
+
+bias mitigation - performance";" FairXAI wheel: Quality (stability, consistency, fidelity - these all refer to quality of explanations) - Robustness (robust statistics) - Sparsity (ease of human comprehensiblity) - Fairness
+
+In general: FairXAI wheel goals all improve explainability
+
+(explanation) fidelity - sparsity
+";"Trade-off dimensions (4.1):
+Privacy - Utility - Effort (e.g. computational cost or added complexity in communcation/infrastructure) triad
+
+Transparency (Explainability) - Privacy
+Fairness - Utility
+
+Transparency - Fairness (4.2)";"Each mechanism is evaluated for each risk so there are bi-directional trade-offs between all three categories here:
+security - privacy
+security - fairness
+privacy - fairness
+
+this also includes the category with theirself:
+security - security 
+privacy - privacy
+fairness - fairness";"Accuracy - Robustness
+Accuracy - Fairness
+Accuracy - Privacy
+Privacy - Fairness
+Robustness - Fairness
+Robustness - Privacy";"Privacy - Fairness
+Privacy - Accuracy
+Fairness - Accuracy";"Fairness - Fairness (e.g. group and individual fairness)
+Fairness - Accuracy";Accuracy - Interpretability;"[Warning: very long cell]
+
+Interpretability _ Fairness
+– simplicity can be a means to enhance interpretability, but …
+– “ensuring interpretability can only decrease the (training) accuracy”
+– “explanations of a fair model’s decisions may (wrongly) rely on sensitive features and exhibit discrimination”
+
+Fairness _ Interpretability
+– “fairness-enhancing methods often require non-interpretable transformations, which are not compatible with interpretability desiderata”
+
+Explainability _ Fairness
+– “it is easier to detect and debate possible biases or unfairness issues with an interpretable model than with a black-box one”
+
+Fairness _ Privacy
+– “it was empirically shown that enforcing fairness constraints may help under certain conditions, but can also exacerbate the observed disparities or even create new ones in real-world applications”
+– “enforcing fairness constraints disproportionately raises the privacy risk of the unprivileged subgroups: ‘fairness comes at the cost of privacy, and the privacy cost is not equal across subgroups’”
+
+Privacy _ Fairness
+– “Overall, DP and [group] fairness are both theoretically incompatible and strongly conflict in practice”
+
+Privacy _ Fairness
+– “the Exponential mechanism can be used to perform the selection given the qualification scores, to both enforce DP for the selection process and improve fairness (here equal opportunity)”
+– “individual fairness tends to improve under anonymization, though the extent of this improvement depends on the specific anonymization method and fairness metric considered”
+
+Privacy (DP) _ Fairness (group fairness):
+– “It is provably impossible to build ML models strictly respecting a given group fairness constraint while respecting DP. … pure (_, 0)-DP and equal opportunity fairness cannot be simultaneously satisfied without reaching trivial accuracy.”
+– “However, it is possible for a DP (pure or approximate) learning algorithm to output a model approximately satisfying given fairness criteria”
+
+Fairness __ Privacy
+– The paper lists a lot of techniques to reconcile the trade-off and achieve both DP and approximately satisfying fairness constraints and a number of studies which have achieved both fairness and privacy (sec. 4.2.5)
+
+Interpretability _ Privacy
+– “Interpretability/explainability and privacy conceptually have antagonist goals”
+– “Explainability tools can be used with the purpose of designing attacks against machine learning models”
+– “Post hoc explainability techniques, by offering explanations as additional outputs, expose a new attack surface”
+– “Interpretable models inherently leak information regarding their training data”
+
+Interpretability _ Privacy
+– Interpretable models are easier to audit, making it easier to detect vulnerabilities
+
+Interpretability __ Privacy
+– The paper lists a number of use cases and techniques that balance both goals (sec. 5.2.2 and 5.2.3)
+
+
+
+
+
+
+
+
+
+
+";Privacy vs utility: the central trade-off. Noise and clipping reduce accuracy. Privacy vs fairness: DP hides the sensitive attributes that fairness needs, and clipping and noise hurt underrepresented groups. Fairness vs robustness: robust filtering discards informative but different updates. Privacy vs robustness: clipping and noise help robustness somewhat, but dropouts break DP amplification assumptions, and privacy hinders anomaly detection. Unlearning vs privacy: unlearning can itself leak privacy. FL vs utility: non-IID data and weak clients degrade the global model.;"Privacy _ Learning
+– “privacy-preserving mechanisms in FL, especially those using perturbation-based techniques, are likely to have a detrimental impact on system learning performance”
+
+Privacy _ Utility
+– “privacy-preserving techniques … can inadvertently distort the integrity of aggregated model updates, leading to potential compromises in utility”
+
+Privacy introduces overheads
+– “the integration of privacy-preserving techniques, such as encryption, incurs additional communication and computational demands”";Privacy - Fairness;Privacy - Fairness;"
+The main (and nearly only) trade-off is privacy vs. utility/accuracy:
+Smaller _ means stronger privacy but lower accuracy (Fig. 4, conceptual curve with an “acceptable threshold”).
+Additional trade-offs mentioned include privacy vs. computational cost or time (greedy allocation, adaptive RF, and cluster-count budget complexity), privacy vs. communication efficiency (LDP in FL), and local noise (LDP) vs. accuracy.
+Table 9 summarizes mechanism-specific trade-offs. _-DP degrades with dimensionality. (_, _)-DP needs _ tuning and risks weaker privacy. LDP adds high local noise and communication overhead. Personalized DP is complex to calibrate and can give uneven guarantees.
+Privacy vs. fairness is flagged as an open issue.
+";Privacy and Transparency, Fairness and Efficiency, - Robustness and Efficiency, Privacy (DP/HE) and Accuracy , Accuracy / model complexity and Explainability, Robustness and Interpretability, Transparency and IP / proprietary concerns, Privacy and Scalability
+Trade-off evaluation approach (free text);;How are trade-offs evaluated or evidenced?;"A formal trade-off cost function
+A grading framework";Comparing model accuracy against training duration (e.g., XLNet achieving high accuracy but requiring over 8 hours to train;Literature references;They are gathered from previous articles. The study is a survey that identifies previous work that either presented trade-offs or refinements between the different techniques deployed for the security goals. ;Both mathematically and from references, see Sections 4.2,4.3, 5.3,5.4;They are not really. Trade-offs are stated qualitatively with citations to the surveyed works. There is no quantitative comparison, benchmark, or formal analysis, and the paper notes the lack of a standard benchmark for robust FL.;They are only discussed in section 5 and not evaluated or evidenced. ;Literature references, no evaluation;Authors present mathematical metrics, but do not evaluate the trade-offs themselves;"The authors do not evaluate the trade-offs themselves, but refer to the reviewed literature. This limitation is even acknowledged: “Simply summarizing the reported results, as we did in Table 8, cannot provide sufficient insight. Fair comparison would require testing the methods on the same model (i.e., same architecture and hyperparameters) with the same evaluation dataset for the same privacy level.”
+[Not sure whether I answered this question in a satisfactory may]";"– Train CNN (TensorFlow 2.8.0 and TensorFlow Privacy 0.8.5) on the MNIST dataset with pretermined privacy parameters under various DP definitions.
+– Two attackers (one simple stochastic threshold attacker, one adversarial ML model)
+– Privacy evaluation: privacy budget, membership advantage, and Area Under the Receiver Operating Characteristic Curve (AUC)
+– Utility evaluation: training accuracy, testing accuracy, noise standard deviation";Literature references, no evaluation;Literature references;"Not all all. The authors rate papers using their own qualitative ratings (Table I, labelled 'empirical analysis'); no measurements or experiments. Note: the abstract's metrics (delay, throughput, energy, privacy level, cost, scalability) differ from those actually used in Table I.";Literature references, no evaluation;Literature references, no evaluation;Literature references, no evaluation;Literature references, no evaluation;"They introduce several methods for fairness evaluation (Section 3) but don't apply them for trade-offs.
+Trade-offs are just references";"Fairness - performance: multi-objective optimization approach with fairness metrics (demographic parity, equal opportunity, disparate impact) and performance metrics (accuracy, precision, recall, AUC-ROC)
+
+Bias mitigation - fairness: impact a given bias mitigation technique has on fairness metrics
+
+bias mitigation - performance: impact a given bias mitigation technique has on performance metrics";"Software frameworks that incorporate both afairness analysis and explainability techniques (Section VIII) 
+
+FairXAI wheel, which highlights 4 most important FairXAI properties and their trade-offs as a guidance (Section IX)
+detection, recording, and communication of potential harms associated with the system
+";Evaluation based on literature and expert group discussion;Based on the surveyed literature the defense mechanisms are categorised as positive, negative, or unexplored in relation to their impact on a given risk category (sub-goals);"Based on surveyed literature
+
+";Based on surveyed literature;Based on surveyed literature;"Based on literature
+
+For the 4 tasks of Alerting, Investigation, Action, and Monitoring they used a set of rules and scores in a hybrid (semi-supervised) learning model to improve accuracy. These rules relied on detection through interpretability. Overall they tried to improve both interpretability + accuracy with the help of human action";Mostly references to mathematical and experimental papers;No empirical or quantitative evaluation. The evidence is qualitative and analytical: privacy-loss accounting (moments accountant, RDP, composition, amplification by subsampling or shuffling), noise-variance arguments, and citations of others’ results. The paper notes that differing paradigms and assumptions make utility hard to compare across studies. It mentions FedML as a standardized benchmark but reports no comparisons.;References to experimental papers;Based on literature and/or (probability) formulas;"Based on the surveyed literature 4 layers are defined (DP technique, ML algorithm & hyperparam., training dataset, underlying distribution) and factors for each layer impacting ""unfairness"" in DP are provided. ";The paper does not run its own experiments. It synthesizes the “Effectiveness” column from each study’s reported results (Tables 4–8), which are largely qualitative claims such as “improves accuracy”, “balanced trade-off” and “better utility”. Utility metrics are cataloged in Table 10. ;Qualitative / conceptual only. Trade-offs are described narratively with illustrative examples and real-world case studies
+Interaction direction (free text);;How the paper explains the direction of the interaction between goals? For example, if Goal A supports, harms, reinforces, etc. Goal B?;harms or no effects;"Advanced model complexity (like Transformers) improves accuracy but harms explainability and reduces computational efficiency (Model Complexity ""destroys transparency"")";Mostly “A versus B” conflicts;"The paper presents a 3D octant with three axes in section 5.2. The octant has each of the three security goals, which defines 8 different cubes. The cubes represent methods that either have reinforcements or trade-offs between the security goals.
+One strange part of the octant is the cube where it contributes negatively to all three security goals. One can ask why this cube is even presneted. Because each of the mentioned techniques should contribute positively to at least one dimension. 
+The authors present Table 5 with all the studies they have looked at that discuss the relationships between security goals on which they base their octant. ";"Section 4, defines the trade offs between accuracy and robustness, Section 5, between fairness and each of the two. 
+Section 4.4 provides solutions between Accuracy and Robustness, ";The paper is very shallow, it only mentions this in like few sentences here and there mainly in the sections where it desribes the challanges of each of the security goals;Mostly goals harming each others in section 5;Differential privacy harms model accuracy: “increasing privacy through noise addition often leads to a reduction in model accuracy”;All 4 directions are mentioned;"DP _ privacy; DP _ utility or DP _ utility
+– “The main challenge of DP-DL is that by setting meaningful privacy guarantees, utility often deteriorates strongly.”
+– BUT: “DP-SGD can improve generalization and thus improve accuracy on the validation dataset”
+– The paper presents techniques for improving the accuracy of DP-DL in Table 7
+
+DP-SGD _ fairness
+“Bagdasaryan et al. showed that applying DP-SGD leads not only to an overall accuracy loss but also underrepresented classes are disparately affected. While a greater imbalance in the training data seems to increase the accuracy gap, Farrand et al. showed that it is significant even in cases of a 30%–70% split, and also for loose privacy guarantees. The observed effect is believed to mainly arise from the clipping of the gradients, which penalizes those samples that result in bigger gradients (i.e., outliers).” [same source cited by “Privacy and Fairness in Machine Learning: A Survey”]
+
+DP (_) security
+“Instead of protecting the model directly, DP can also be used to improve the detection of attacks. This approach can be viewed as a kind of anomaly detection, where the attack scenario is the outlier/novelty. Anomaly detection with DL models (e.g., autoencoders, CNNs) is based on the model’s tendency to underfit on underrepresented subgroups (i.e., the model’s error is expected to be higher for atypical inputs). Training the model with DP amplifies this effect. While this leads to negative consequences in the context of fairness and bias, here it can be used to improve the performance of anomaly detection.";"Privacy _ utility: stronger privacy (smaller budget / more noise) lowers accuracy; relaxed DP definitions aim to soften but cannot remove this ('it still inevitably results in a decline in utility')
+
+Also privacy _ efficiency (more epochs to converge, extra tuning cost)";"Explainability _ Privacy
+– “creating privacy awareness in users”
+– “ascertaining that privacy of a system is achieved”
+– “determining correlations with identifiable data for removal”
+
+Explainability _ Privacy
+– “explanations can reveal sensitive information contained in models and training data”";"Data accessibility _ security and privacy
+
+Accuracy _ discrimination, biases, citizen rights
+– “Accuracy comes at the cost of propagating human biases and discrimination inherent in the data used for machine training. Public managers must decide on the acceptable error rates against the risk of marginalisation of vulnerable communities.”
+
+Accuracy _ transparency and accountability
+– “Lack of transparency puts accountability and responsibility for AI-based decisions into question. … However, a related tension ensues in the ability to game the system if such models were to become fully transparent.”";—;"Mostly PETs _ Fairness:
+– anonymisation hinders bias discovery and is easier to reverse for protected groups;
+– FL propagates/aggravates bias across parties;
+– DP skews influence toward majority subgroups and harms accuracy of individual decisions;
+– encrypted processing/FL raise autonomy and market-power (socio-legal fairness) concerns.
+
+Some PETs _ Fairness:
+– DP-induced predictive multiplicity may help satisfy individual fairness;
+– MPC can certify/learn/verify fair models.
+
+Also Privacy _ Accuracy (more noise, less accuracy).
+
+Even Federated and distrbuted analytics _ Autonomy:
+– “Data subjects are often unaware of their participation in this type of analytics, and even when they gain awareness they lack the capacity to technically object to that.”";"Robustness _ Explainability: “Studies show that deep learning models’ robustness against adversarial attacks positively correlates with their explainability. Etmann et al. find that models trained with robustness objectives show more interpretable saliency maps.”
+
+Explainability _ Robustness: it has been empirically shown “that a model can be more robust to adversarial attacks if it is trained to produce explainable gradients”
+
+Environmental Well-being _ Fairness: “the efforts for ensuring the environmental well-being of AI techniques, such as reducing the cost of training large AI models, are in accordance with the fairness principle of trustworthy AI”
+
+Explainability _ Accountability: “For accountability, it is important to further enhance the explainability of the AI system. Only when we have a deep and thorough understanding of its theory and mechanism can we fully rely on it or make a well-recognized responsibility distribution scheme.”
+
+Robustness _ Privacy
+Robustness _ Fairness
+Fairness _ Privacy
+
+Explainability _ Security: “Recent studies have demonstrated that due to their data-driven nature, explanations of AI models are vulnerable to malicious manipulations.”
+
+";"Privacy _ Fairness
+Fairness _ Privacy";"Utility _ Explainability: argument is “the more the model, the less explainable its logic gets”
+
+As Privacy = DP in this paper, also (see row 16):
+Privacy _ Explainability
+Privacy _ Utility";For all trade-offs: Fairness up - goal down and vice-versa;"fairness - performance: negative
+bias mitigation - fairness: positive
+bias mitigation - performance: negative";"(explanation) fidelity - sparsity: negative
+explainability - fairness: can be positive and negative depending on the application/interaction";"Privacy - Utility - Effort: negative
+Transparency (Explainability) - Privacy: negative
+Fairness - Utility: negative
+Transparency - Fairness: positive";"As the framework is based around the defense mechanisms you can't really show a specific direction between (sub-)goals.
+Usually there are some positive interactions for a mechanism in it's own category and only negative/unexplored one's in the other.
+One exception is group fairness which is positive for fairness and attribute inference (privacy)";"Mostly negative, but not exclusively. Mutual support is reported: DP tools can be used to ensure individual fairness, while group fairness increases MIA risk; methods that improve robustness also improve explainability and fairness; causal learning improves the privacy-accuracy trade-off. The abstract says the desiderata ""may mutually inhibit or reinforce each other"".";"Privacy - Fairness: negative (both directions)
+Privacy - Accuracy: negative
+Fairness - Accuracy: negative";"Fairness - Fairness: negative
+Fairness - Accuracy: negative";Accuracy - Interpretability: negative;"Interpretability _ Fairness
+Fairness _ Interpretability
+Explainability _ Fairness
+Fairness _ Privacy
+Privacy _ Fairness
+Privacy _ Fairness
+Interpretability _ Privacy
+Interpretability _ Privacy
+
+
+
+
+
+
+
+";Tension: privacy vs utility, privacy vs fairness, fairness vs robustness, and the trust–accuracy tension. Synergies: FL and DP complement each other (FL gives scale and DP gives guarantees), and DP noise and clipping can improve robustness to some extent. Mixed: compression and parameter selection improve both noise and communication but can lose utility.;Privacy _ Performance;"Privacy - Fairness: Discussed from two perspectives
+Both directions exist but negative is predominant
+Positive only for individual fairness";"Privacy - Fairness: both directions
+positive:  ""DP aligns, by definition, with individual
+fairness while its exacerbation of disparities is observed for group fairness; hence, our survey focuses on the latter""";conflicting;conflicting: optimizing one trustworthiness metric in isolation frequently degrades another (better privacy results in lower accuracy)
+Lifecycle location of trade-offs (free text);;Where in/after/before the lifecycle do the trade-offs emerge?;Not specified;During the Learning and Analysis (training) phase and the Evaluation and Result phase;Training;The trade-offs are during the model training.;Pre-in-post processing.;In all three phases as I understand it, pre-in-post processing;All stages;Training;Mostly before or during training;Training;Training;Post-deployment. All privacy attacks or unintended disclosures are executed on/happen in a trained XAI model (Section 4).;Not explicit, I would locate the paper’s focus at (post-)deployment. Some trade-offs (s. a. accuracy–non-discrimination) occur at training.;Not mentioned.;Unspecified;Not framed by lifecycle stage. The examples are diverse, ranging from pre-processing (bias reduction in training data) to the training phase (FL) to output transformations for fairness.;Unspecified;According to the authors, the largest portion of DP-XAI research “examines how model training under DP affects explainability”;Not discussed;model evaluation and training;Not defined;Not defined;Not defined but the risks/defenses can occur during pre-processing, training, and deployment;Different locations (mostly pre-processing/fitting, training);0;Mostly pre-processing/training;Deployment (Classification task);Everywhere;During training, at each round: local clipping and noising, aggregation, sampling, and update frequency. At the communication and aggregation layer: secure aggregation, shuffling, and compression. At the final model and inference stage: output perturbation and black-box attacks. At fine-tuning of LLMs, in online FL on streams, and in post-hoc unlearning.;Training;Mostly training and decision tasks;Training;"Training is where most trade-offs are located: noise on gradients and parameter updates, per-round budget consumption in FL, and the iteration-wise budget in clustering and k-means.
+Preprocessing/data release: synthetic or perturbed data, and non-interactive data release for decision trees (DT-Diff).
+Inference/finalization: limited. Most reviewed algorithms apply no DP at inference (Table 3), relying on post-processing immunity. The paper notes that per-query budget consumption limits the number of DP-protected predictions, and that the alternative of injecting noise into all parameters degrades utility.
+Aggregation (FL server side): global model aggregation privatized with Gaussian noise.
+";Across the whole lifecycle. Bias/fairness tensions emerge from problem definition _ data collection _ training _ deployment. Privacy–utility and accuracy–explainability tensions arise mainly at model design/training. Post-deployment: data drift / distribution shift degrades performance in ways static pre-deployment evaluation misses. Emphasis on training and deployment/monitoring.
+Multilateral interactions (free text);;Does the paper discuss more than pair-wise trade-offs and interactions? If yes, what?;Not specifically but they present a trade-off cost function that explicitly combines three goals: accuracy, energy, and scalability;No;Very briefly in one sentence: “trade-offs can involve two or more performance metrics/objectives”. Lists first-hand literature in Table 8. No further discussion or analysis of the multi-way interactions themselves.;Yes, they define a three-dimensional evaluation and analysis framework, the PEF Matrix (Privacy, Efficacy, Fairness) based on the interconnections.;Yes, in Section 5, fairness, accuracy, and robustness. However, it still does a pairwise comparison between each of the two (accuracy and robustness), in relation to fairness. ;No, not really;No;No;No;Only in one summary sentence: “DP can also influence the performance, usability, fairness, or robustness of the algorithm.”;No;"Privacy, explainability, utility
+– Mentioned on p. 21: “Abbasi et al. (2024) used a different approach on the data and employed DP for synthetic data generation for training of different model architectures. They used similarity scores to track the change in explanations while utility loss evaluated the drop in accuracy, thus quantifying the triad of privacy, utility and explainability”
+– Identified as a research gap: “Determining the appropriate tradeoff between the triad of privacy, explainability and utility, can help to achieve the right measure of balance between these properties. This could be achieved with the help of tools or tuning mechanisms. For instance, the use of compatibility matrix (Abbasi et al., 2024) or hyperparameters, such as the privacy budget in differential privacy or the parameter k in k-anonymity, is useful in tuning the desired level of these required properties.”";Very briefly in predictive accuracy vs transparency and accountability vs gaming the system: more transparency supports accountability, but enables gaming (in our own words: reduced robustness);No;No;Broad framework of six high-level goals. Multilateral interactions are acknowledged in the beginning of Section 9. To cite one sentence: “The realization of one dimension could violate another dimension, which makes it impossible for two or more dimensions to be met simultaneously in some scenarios.”;No;"Only implicitly. The paper says that it investigates the PUE trilemma, but this is then broken down to pairwise trade-offs. Only in one place, the authors hint at a really non-pairwise trade-off:
+“Privacy-utility trade-offs are explanation-dependent: The impact of DP noise varies across explanation tasks. While aggregate explanations can tolerate moderate noise without losing interpretability, instance-level explanations such as recourse are far more sensitive, as even small perturbations can invalidate actionable recommendations.”";No;Not explicity mentioned but you could argue that there is a bias mitigation - performance - fairness trade-off (which is basically the fairness - performance trade off);No;Privacy - Utility - Effort are defined as a triad but not discussed in detail;Not explicitly in the context of trustworthy AI, this survey systematises the effects of defences against privacy, security, and fairness risks effects on other risks;Says it's rare and gives some examples without discussing it's results or implications (2A);No;No;No;"Joint interaction is acknowledged and broken down into pairwise interplays:
+“[Privacy, fairness, and explainability] are often considered in isolation, while in practice it is necessary to enforce them simultaneously. Characterizing their mutual interplays is hence an important research avenue, which has attracted some attention in the last years.”";Not extinsively investigating, but mentions the followings: Privacy–fairness–robustness is the explicit triad, and the authors call for studying the three simultaneously. Privacy–utility–communication efficiency, and privacy–utility–trust model, are also discussed. Unlearning–privacy–DP is raised as an open question.;No;"Computational cost/Accuracy loss of ""good privacy/fairness trade-offs"" is discussed briefly";No;No multilateral interactions. There is some hints for future work;"Yes (conceptually). States trustworthiness ""is not a single, unified metric, but a collection of partially overlapping and sometimes conflicting properties,"" . Cites TrustLLM's eight-principle multidimensional evaluation. However, no formal three-way trilemma or quantitative multilateral analysis is provided."
+Adversarial interactions (free text);;Does the paper discuss adversaries exploiting multiple goals at once?;No;"Not explicitly discussed in a security context; instead, the paper focuses on linguistic challenges (sarcasm, irony, ambiguity) as ""obstacles"" to goals";No;They only mention this very briefly at the start of section 5.1.;"They mention something in Section 5.4.1 ""They further propose data poisoning attacks that can reduce the test accuracy and cause a significant loss in test data fairness"". I think in some areas of the paper they say about attacks that could compromise more than one goal.";No explicitly, but some of the attacks they describe on each of the goals, affect more than one goal;no;No;No;No;No;No;No;No;No;No;No;No;No;No ;No;No;No;No;No;No;No;No;Insiders: the server and clients, either honest-but-curious or malicious, usually with white-box access. Outsiders: eavesdroppers and third-party analysts, usually black-box. Attacks: membership inference, property inference, class-representative inference (including GAN-based), and deep leakage from gradients. Active malicious clients can tailor their updates to boost attack accuracy. Other attack surfaces: linkage attacks on shuffling, difference attacks on unlearned models, and poisoning, Byzantine, and backdoor attacks (discussed under robustness, although the paper says its focus is privacy threats). Defense side-effects: privacy and heterogeneity prevent the server from detecting anomalous clients.;No;No ;No;"The paper does not systematically analyze adversary models or attack-success vs. _. However, there are some texts on the effect of DP on Security: Attacks that DP is intended to defend against: membership inference, attribute inference, reconstruction attacks (including on non-image data [119]), model inversion, re-identification, similarity attacks, and background-knowledge attacks (DP-TrajGAN).
+FedEDP [39] is highlighted as resisting “DP-exploiting poisoning attacks”, where the DP noise or parameter selection can itself be exploited by an attacker. The agent adapts _ to counter this.
+GANobfuscator audits membership inference to calibrate budgets [146]. Wunderlich et al. [139] test white-box membership inference on three NN architectures.
+Ryu et al. [119] assess DP’s practicality against reconstruction attacks in collaborative inference for IoT.
+";"Yes; a security subsection covers adversarial threats: model extraction, evasion, poisoning/training-time attacks, model inversion, membership inference, attribute inference, re-identification, and (for LLMs) prompt injection. Discusses defenses (adversarial training, data sanitization, complete vs. detection-only defenses). Attacks are shown to compromise privacy, security, and robustness jointly, though the paper does not frame a single adversary deliberately exploiting a trade-off between goals."
+Other factors;;Does the paper identifies other factors (e.g., model overfitting) that affect interactions/ tradeoffs among protection goals?;Model Overfitting: Specifically identifies that overfitting to local data can reduce the model's generalizability and negatively impact robustness;"Class Imbalance: Identified as a significant challenge in sentiment classification that affects consistency and accuracy
+Linguistic Challenges: Factors like sarcasm, irony, linguistic ambiguity, and subjectivity act as obstacles that require specialized methods and increase computational complexity
+Model Complexity: Directly affects the trade-off by ""destroying transparency,"" which is undesirable for explainability goals
+";—;"Yes, in section 5.1, the authors discuss the relations between goals. At one part they discuss the fairness and the pursuit of similar performance across nodes can lead to overfitting and therefore the risk for privacy leakage. 
+There are a number of other factors too mentioned under the same section.";The paper mention that for instance adversarial training techniques reduce fairness while fairness machine learning techniques lower robustness.;No;Yes, it does but briefly in section 5;Not directly. The paper mentions that FL-DP methods have “effects on model performance, scalability, and efficiency” and that “implementing FL-DP in the IoMT is challenging due to devices’ limited computational power, memory, and battery life”;"There are some half sentences on other trade-offs than privacy–fairness:
+– Laplace mechanism “can lead to a considerable loss of output accuracy”
+– Exponential mechanism: “When the dataset is huge, the exponential process can be computationally costly. In addition, as the privacy parameter falls, the precision of the result degrades.”
+– Fully homomorphic encryption “exhibits a high level of computational complexity that can render it infeasible for certain applications”
+– Somewhat homomorphic encryption “is typically associated with higher computational overheads and requires more computational resources, which can affect its overall efficiency and practicality”";—;“We noticed that models with added privacy preservation algorithms require more epochs to converge, even when the original models could converge in fewer epochs.”;It it mentioned that memorisation and model overfitting are sources for information leakage.;—;—;—;Overfitting in adversarial defense approaches, see row 16;—;—;No;—;Accuracy and other quality related goals and their relation to fairness are also referred to by various studies referenced, esp. in Section VI and VII. But the differentiation between this and quality of explanations is not 100% clear to me and the detail for these trade-offs is not explained in much detail;"Sect. 4.2: ""further potentially relevant dimensions were identified in the form of
+regulatory requirements and user acceptance, although these do not tend to be clearly
+disjointed and have a strong indirect effect on the other dimensions presented. For this
+reason, the consideration of regulation as a cross-sectional variable and the inclusion of
+acceptance as a component of utility were discussed""";—;—;"""fairness can increase privacy risks. To achieve fairness, it may be necessary to
+collect additional demographic information about users, even if it is irrelevant to the task at hand.
+This data collection is aimed at guiding modifications to the model, such as addressing inconsistent
+responses or removing discrimination in statistical models. However, the collection of
+such sensitive information raises privacy concerns, as it expands the scope of data being collected
+and potentially increases the risk of privacy breaches"" (5.4)";—;"While not explicitly stated there is some support for a positive interpretability - human-in-the-loop interaction. During fraud detection a human must often analyze results to confirm (4.2.1): "" Besides the need to justify action (account suspension, declaration of suspicion to authorities, etc.) and to help human investigation (experts analyze easily a limited number of fraud factors), the process of cheque fraud detection implied different human teams at each step.";“Overfitting can increase these [Membership Inference Attack] vulnerabilities, but also their [i.e. different subgroups] disparities”;Centralized vs decentralized (P2P) architecture. Non-IID data, client heterogeneity, and client dropouts. Model size, bandwidth, and discrete arithmetic needs from secure aggregation. Pre-trained fine-tuning vs training from scratch, and streaming data. Regulation (GDPR).;—;—;—;"Data characteristics: dimensionality (a major limit for Laplace/_-DP), non-IID data, inter-record correlation and temporal correlation violating the independence assumption, multi-attribute data, and unbalanced data.
+System factors: heterogeneity of FL devices, communication cost, computational cost and scalability (large clusters, streaming data), and the absence of a trusted third party.
+Hyperparameters: clipping threshold C, batch size, noise scale, sampling rate, _, and the number and depth of trees.
+Library choice: Opacus vs. TensorFlow Privacy [68] (TF Privacy more accurate but slower).
+Real-world adoption cited: Apple, Google (RAPPOR) and Samsung.
+Application domains with extra requirements: IoV/VANET, medical data, and trajectory data.
+";"Model complexity / black-box depth; data quality, imbalance, and representativeness; data/distribution drift; intersectionality of protected attributes; resource/computational constraints; proprietary/IP constraints; regulatory and domain context; scale of deployment (systemic vs. model-level risk); ""overly cautious"" model calibration; non-deterministic LLM outputs / hallucination."
+Gaps / inconsistencies identified (free text);RQ3;What gaps or inconsistencies exist in current survey literature?;"3.5.2 Research gaps:
+
+i. Dynamic Optimization of Trade-offs: Current
+approaches often address energy efficiency, model accuracy, and scalability in isolation rather than dynamically
+optimizing the trade-offs among them.
+ii. Unified Frameworks for Energy Efficiency and
+Accuracy: There is a lack of comprehensive frameworks that seamlessly integrate energy-efficient practices with high model accuracy.
+iii. Scalability Solutions with Limited Resources: Many
+scalability solutions assume abundant resources, which
+is not always the case, especially for IoT devices and
+mobile endpoints.
+iv. Heterogeneous Device Handling: FL frameworks
+struggle with the heterogeneity of participating devices
+in terms of computational power, memory, and battery
+life.
+v. Privacy and Security Integration: Integrating privacy-preserving mechanisms with energy-efficient and
+scalable solutions is complex and often overlooked.";"Not explicitly, but highlights the following need for the future work: In the future,
+SA will be model tuning in more balance between accuracy,
+computational overhead, and explainability, with emphasis on
+small models, better explainability, and processing dynamic
+multilingual data.";Lists only first-hand gaps in Section IX C.;"The whole section 5.2 and table 5 are super superficial. It lists some papers that talk about techniques, but when it actually comes to understanding, one has no idea how much one technique actually contributes positively or negatively to other security goals.  
+It is entirely unquantifiable. Also, the cubes had a negative impact on other security goals. The paper does not make any effort to explain the exact impact. I guess they are just listing papers discussing different techniques, and those who are interested can go and read the original research. For me, this is a major drawback, the paper just lists papers like a catalog, that's the extent of the contribution. ";The authors mention that  fairness-accuracy and fairness-robustness are less explored that factors with accuracy-robustness.;"From the paper's challenges sections: balancing effectiveness and efficiency of privacy mechanisms; data memorization; the need for hybrid privacy approaches (Sec. 3.3). Robustness under non-IID data; balancing robustness and utility; no standard RFL benchmark (Sec. 4.3). Dishonest clients in fair FL; incentive mechanisms in non-monopoly settings; explainability for fairness (Sec. 5.3). No rigorous quantifiable definition or evaluation of explainability, and privacy/communication constraints on XFL (Sec. 6.3).";From the paper (Sec. 6): trustworthiness has been studied from a static perspective rather than across the foundation-model lifecycle (Intro). Challenges include accountability and transparency, domain-specific generalization, data documentation for transparency and fairness at scale, undetected discriminatory behaviour, bias and privacy risks in training data, privacy leakage, value alignment, and black-box interpretability (6.1). Future directions include domain-specific trustworthy requirements, hierarchical trustworthy improvement, and the feasibility of implementing trustworthy FMs (6.2).;—;"Second-hand gaps: Privacy and fairness have been surveyed separately.
+
+First-hand gaps: Evidence on whether they conflict or align is contradictory. Minority considers bias mitigation without access to sensitive attributes. Group-aware privacy metrics and privacy mechanisms that adapt to groups.";"Nonstandardised terminology
+“Names that are used ambiguously in the research field can add to the confusion. For example, model inversion can refer to inferring (1) the attribute of a single record or (2) the attribute of a class. … As a result of this ambiguous meaning, contradicting conclusions emerged about whether DP protects against model inversion attacks. Some used the first interpretation and concluded that DP naturally also protects against model inversion. Others used the second interpretation and showed that DP does not always do so.”";—;No gaps specifically for survey literature, but for XAI research (see below);Lists a research agenda, but not gaps in existing survey literature;Not discussed. Even though the abstract claims to uncover “avenues for future research”, it doesn't.;Not necessarily survey gaps: Fairness implications of PETs as well as market-imbalance/competition aspects are underexplored;Not in survey literature, but the paper explicitly points out the Fairness–Performance Trade-off for future research.;Not specifically survey literature, but “there’s limited research on privacy-fairness tradeoffs for speech processing technologies”;"It proposes future research directions, but does not explicitly identify gaps in survey literature.
+Motivation: existing PPXAI surveys organise work by threat models, attack surfaces, benchmark robustness or high-level trust properties, not by structural interaction between concrete DP mechanisms and explanation paradigms (Table 1).";Trade-offs are introduced as open research directions for fairness in federated learning;"exploring domain-
+specific adaptations that reduce bias while minimizing
+performance loss
+
+need for scalable,
+user-friendly tools that enable practitioners to easily integrate
+fairness objectives throughout the machine learning pipeline";"Resolving the trade-offs (between the FairXAI wheel properties) requires further exploration in the field (Section IX)
+
+Certain topics, such as clustering and health not explored sufficiently (Section X)
+
+post hoc explainability in repesentation learning is challening (Section X)";"""aspects falling under the “utility” dimension, such as “ML model performance” and “user acceptance”, can be influenced in different directions by privacy-enhancing measures, which makes it difficult to make general statements about the link between these dimensions"" (5)";"""Current literature lacks a comprehensive understanding of unintended interactions between defenses (intended to protect against some risks), and other unrelated risks"" (7)
+""how to design effective defenses and select the right combination of defenses to minimize increases in susceptibility to other risks?"" (7)
+
+Section 5 focuses on unexplored interactions: explanations and distribution inference; group fairness and data reconstruction (there is table mapped with more info if needed)";"""Multiple definitions of fairness and privacy exist. It is important to ask for an appropriately strong measure of these aspects of trustworthiness: too weak guarantees allow vulnerability along these axes, while too strong guarantees implicitly limit achievability. The choice of which definitions and metrics to employ should be done in conjunction with a subject matter expert"" (V)";"""The interaction between privacy and fairness is an under-studied topic. Existing works have focused on exploring the two notions in
+isolation, either focused on privacy-preserving machine learning  or on paradigms that
+respect fairness. However, as demonstrated by several studies, privacy and
+fairness may compete with each other."" (6)
+Open question: ""How can one satisfy fairness at
+both the algorithm and the client levels while preserving privacy in FL?"" (6)";"see 6.2:
+""It may be difficult to determine which types of fairness are most appropriate for a given context and how to balance them appropriately""
+""Different people and groups may have different definitions of fairness, and these definitions may change over time""
+""many of the current approaches to ensuring fairness in AI rely on statistical methods and assumptions that may not accurately capture the complexity of human behavior and decision-making. For example, group fairness metrics may not consider intersectionality or the ways in which different dimensions of identity (such as race, gender, and socioeconomic status) interact and affect outcomes""";"""Human processes of evaluation and action against the fraudster makes it difficult to simply compare machine learning algorithms on their performance or
+explanatory power outside of their use by the practitioner"" (Conclusion)";—;"from the paper: ""FL and DP show increasing promise 
+for safeguarding private data in the AI 
+era, their combination still faces severe 
+challenges in emerging AI applications. 
+Also, they need further consideration 
+and improvements on other practical 
+issues.""";“The existing surveys in the field offer limited insights into privacy assessment metrics and methods …”;"See Section 7:
+""The development of a unified theoretical framework to characterize and reason about fairness issues arising in general de-cision tasks is still missing. Of particular importance would be to capture the relation between the privacy loss values and the fairness violations resulting in both decision-making and learning settings."" 
+
+""fairness in private ML tasks may be impacted by key hyper-parameters"" 
+
+understanding of link between privacy/fairness and model robustness is currently missing. 
+
+""impacts that may arise in algorithms and generative models producing private synthetic datasets as well the development of mitigation
+measures"" ";"""Model capacity and architecture, and training hyperparameters of a model, can affect the exacerbation of disparities when the model is trained with DP. However, the underlying mechanisms remain unclear"" (IV(B))
+
+""The impact of group imbalance remains contested. While several studies show that group imbalance plays a significant role, others have noted that disparities can still be exacerbated without group imbalance."" (IV (D))
+
+""current literature lacks evidence and analysis on the relative importance of contributing factors, through ablation studies or scaled analyses, which hinders a deeper understanding of the issue and the development of effective mitigation strategies"" (VII(A))
+""interaction between related factors across different layers of the taxonomy is underexplored"" (VII(A))
+
+""Further investigation is needed into the role of distributional properties, individual data characteristics, and group distance to the decision boundary"" (VII(B))
+""we still have a limited understanding of how individuals are impacted by DP’s disparate effect"" (VII(B))
+
+""Research papers often adopt varying fairness notions, making it difficult to compare their conclusion"" (VII(C)) More on this below in the paper if needed";"
+No standardized framework for setting privacy budgets in real-world ML.
+DP assumes independent records, but real data are correlated (spatial, temporal, inter-record).
+Poor handling of high-dimensional data. Some techniques are restricted to single-value sensitive attributes.
+Accuracy drops sharply under strict budgets, and some models perform poorly even at low noise.
+Budget partitioning (the optimal ratio) is unresolved. Clustering budget allocation grows complex as the number of clusters increases.
+FL: non-IID data, heterogeneity, communication efficiency, and no trusted third party.
+Deep learning: per-query budgets limit the number of private predictions, while whole-model noise injection degrades utility. Secondary-attribute privacy risks remain (PPSA).
+Fairness-aware budget allocation is an open problem.
+Future directions proposed: MOO, evolutionary algorithms (GA/MA) for budget allocation, GAN-based DP, and Bayesian DP in FL.
+";"Lack of standardized benchmarks for trustworthiness metrics _ fragmented, inconsistent evaluation across industries. - Need for deeper exploration of trade-offs under resource constraints (how to prioritize competing objectives). - Existing frameworks/metrics not adapted to generative AI / LLMs; gap between simulated and real-world performance. - Static, pre-deployment evaluations fail to capture post-deployment degradation (data drift) _ need dynamic/continuous evaluation. - Fairness metrics oversimplify societal complexity and ignore intersectionality. - Fairness tools address data/algorithmic processes but not underlying sociotechnical structures. - Standard accuracy metrics do not capture explanation quality or multidimensional trustworthiness."
+Backward search;Looking for more papers;Look into the references and see if there is a relevant survey.;—;—;—;Zhang et al.: A Survey of Trustworthy Federated Learning: Issues, Solutions, and Challenges;—;—;—;—;—;—;—;—;—;—;—;—;—;—;Chen et al.: Privacy and Fairness in Federated Learning: On the Perspective of Trade-off.;"Ferrara: Fairness and bias in artificial intelligence: A brief survey
+of sources, impacts, and mitigation strategies";—;—;Fioretto: Differential privacy and fairness in decisions and  learning tasks: A survey;—;—;—;—;—;—;—;—;—;—;—
+Forward search;;Look into the papers citing this one and see if there is a relevant survey.;—;—;—;—;—;—;—;—;—;Jahan et al.: Systematic Literature Review on Differential Privacy in Machine Learning;—;Sun et al.: Navigating the Privacy-Explainability-Utility Trilemma: A Survey of Differential Privacy and Explainable AI.;—;—;Leschanowsky & Das: Examining the Interplay Between Privacy and Fairness for Speech Processing: A Review and Perspective;—;—;—;—;—;—;—;—;—;—;—;—;—;—;—;Yao and Juarez: SoK: What Makes Private Learning Unfair?;—;—;—
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
